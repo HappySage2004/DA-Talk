@@ -1,0 +1,1001 @@
+Time,Location,Mine Type,Equipment Involved,Incident Type,Worker Experience,Shift,Weather Conditions,Geological Data,Safety Protocol Adherence,Previous Incidents in Area,Severity
+7:24:17,Tunnel 1,Non-Metal,Haul Truck,Fire,5,Night,Fog,Sandstone,No,7,Moderate
+17:38:27,Drift 2,Metal,Conveyor,Transportation,9,Afternoon,Clear,N/A,Yes,10,Moderate
+16:35:27,Stope 3,Metal,Haul Truck,Fall of Ground,28,Night,Snow,Shale,No,8,Severe
+1:29:51,Drift 2,Metal,Haul Truck,Equipment Failure,19,Day,Rain,Shale,No,4,Severe
+19:55:39,Drift 2,Coal,Conveyor,Explosion,24,Night,Clear,Sandstone,Yes,7,Severe
+12:33:24,Stope 3,Metal,None,Fire,17,Day,N/A,Shale,No,9,Minor
+1:47:56,Drift 2,Coal,None,Handling Materials,22,Afternoon,Fog,Limestone,No,5,Moderate
+13:36:14,Surface Area,Coal,None,Gas Leak,14,Day,Fog,Granite,Yes,2,Minor
+15:20:24,Shaft A,Coal,Drill,Equipment Failure,14,Afternoon,Snow,N/A,Partial,4,Moderate
+6:20:01,Drift 2,Coal,Haul Truck,Fall of Ground,26,Afternoon,N/A,N/A,Partial,10,Moderate
+22:15:57,Shaft A,Metal,Loader,Transportation,15,Day,Rain,Limestone,No,2,Moderate
+4:48:11,Drift 2,Non-Metal,Conveyor,Handling Materials,7,Night,Rain,N/A,Yes,3,Moderate
+11:09:06,Shaft A,Metal,Haul Truck,Handling Materials,21,Day,Snow,Shale,No,1,Minor
+22:26:19,Drift 2,Non-Metal,Haul Truck,Explosion,12,Night,Snow,Granite,Yes,8,Fatal
+14:45:15,Stope 3,Non-Metal,Drill,Explosion,19,Afternoon,N/A,Granite,No,9,Fatal
+8:41:35,Drift 2,Metal,Haul Truck,Gas Leak,22,Night,Snow,Sandstone,Partial,7,Severe
+3:50:28,Shaft A,Non-Metal,Conveyor,Gas Leak,18,Night,Clear,Sandstone,Yes,7,Severe
+14:01:29,Tunnel 1,Coal,Haul Truck,Explosion,6,Day,Snow,Sandstone,Yes,2,Fatal
+6:50:08,Shaft A,Coal,Loader,Fire,12,Afternoon,Rain,Sandstone,Partial,5,Moderate
+8:08:57,Surface Area,Coal,Loader,Explosion,20,Day,Snow,N/A,Partial,4,Severe
+12:23:33,Stope 3,Metal,Haul Truck,Equipment Failure,12,Afternoon,Clear,Granite,Yes,2,Moderate
+5:31:45,Surface Area,Non-Metal,Loader,Transportation,20,Day,N/A,Granite,Partial,8,Minor
+14:27:47,Stope 3,Non-Metal,Drill,Gas Leak,14,Afternoon,Fog,Sandstone,No,3,Fatal
+11:06:45,Shaft A,Coal,Loader,Handling Materials,10,Afternoon,N/A,Shale,No,5,Minor
+6:50:15,Shaft A,Metal,Loader,Handling Materials,17,Day,Rain,N/A,No,2,Moderate
+13:36:10,Surface Area,Coal,Loader,Fall of Ground,4,Day,Fog,Granite,Yes,10,Moderate
+7:02:08,Stope 3,Non-Metal,Conveyor,Handling Materials,7,Afternoon,Fog,N/A,Partial,0,Moderate
+20:04:56,Stope 3,Coal,Drill,Gas Leak,8,Afternoon,Snow,Limestone,Yes,6,Severe
+14:10:02,Shaft A,Metal,Haul Truck,Fall of Ground,19,Afternoon,Rain,N/A,Yes,7,Moderate
+17:08:55,Shaft A,Coal,Haul Truck,Handling Materials,4,Afternoon,N/A,Granite,No,2,Moderate
+0:34:12,Surface Area,Coal,Haul Truck,Gas Leak,12,Night,Fog,Granite,Partial,3,Severe
+16:30:27,Stope 3,Non-Metal,None,Equipment Failure,6,Day,N/A,Granite,Partial,5,Moderate
+8:53:09,Tunnel 1,Metal,Conveyor,Fall of Ground,1,Day,Snow,Limestone,No,4,Minor
+13:46:15,Stope 3,Non-Metal,Conveyor,Fall of Ground,23,Afternoon,N/A,Granite,No,9,Moderate
+8:17:50,Drift 2,Coal,None,Gas Leak,18,Afternoon,Rain,Shale,No,7,Moderate
+22:14:12,Shaft A,Coal,Conveyor,Fall of Ground,25,Day,Snow,Limestone,No,8,Moderate
+7:32:12,Drift 2,Non-Metal,Haul Truck,Explosion,30,Afternoon,Fog,Granite,Partial,5,Fatal
+2:44:36,Shaft A,Metal,Loader,Handling Materials,14,Afternoon,Clear,Limestone,Partial,4,Minor
+17:14:17,Drift 2,Non-Metal,Conveyor,Gas Leak,30,Night,N/A,Limestone,No,6,Fatal
+8:14:26,Surface Area,Metal,Haul Truck,Handling Materials,8,Day,Clear,Granite,No,6,Minor
+2:22:26,Tunnel 1,Non-Metal,Haul Truck,Fall of Ground,0,Night,Snow,Granite,No,8,Moderate
+13:22:56,Tunnel 1,Coal,None,Fire,4,Night,N/A,Sandstone,Partial,2,Minor
+6:49:23,Surface Area,Metal,Drill,Handling Materials,8,Afternoon,Snow,Sandstone,Partial,9,Moderate
+12:08:47,Shaft A,Coal,Conveyor,Handling Materials,25,Day,Rain,Shale,No,3,Minor
+4:44:13,Drift 2,Metal,Loader,Gas Leak,16,Day,Snow,Shale,Yes,4,Severe
+13:12:37,Drift 2,Coal,Loader,Transportation,18,Afternoon,Rain,Sandstone,Partial,7,Moderate
+22:54:12,Surface Area,Metal,Conveyor,Equipment Failure,18,Night,Rain,Shale,No,2,Severe
+14:44:03,Shaft A,Non-Metal,None,Handling Materials,21,Day,Rain,Shale,Yes,10,Moderate
+21:10:35,Stope 3,Coal,Loader,Equipment Failure,4,Day,Rain,Granite,No,6,Moderate
+1:35:28,Tunnel 1,Metal,Haul Truck,Equipment Failure,9,Day,Snow,Shale,Yes,3,Moderate
+1:42:23,Shaft A,Coal,None,Equipment Failure,2,Night,Clear,N/A,No,6,Severe
+4:11:34,Surface Area,Non-Metal,None,Explosion,15,Day,Clear,Granite,No,5,Moderate
+9:34:03,Surface Area,Non-Metal,Haul Truck,Transportation,1,Day,Clear,Shale,No,5,Moderate
+6:20:43,Shaft A,Metal,Drill,Handling Materials,3,Night,Rain,Granite,No,0,Minor
+4:27:25,Shaft A,Non-Metal,Haul Truck,Fall of Ground,4,Afternoon,N/A,Sandstone,No,9,Severe
+15:35:56,Stope 3,Metal,Haul Truck,Fire,10,Night,Clear,Granite,No,3,Minor
+8:02:31,Stope 3,Metal,Haul Truck,Fall of Ground,6,Day,Fog,Granite,No,6,Severe
+10:35:11,Surface Area,Metal,Haul Truck,Fall of Ground,14,Day,Snow,Limestone,Partial,2,Minor
+4:58:33,Tunnel 1,Non-Metal,Conveyor,Fire,16,Night,Rain,Sandstone,Yes,2,Moderate
+3:02:48,Surface Area,Non-Metal,Conveyor,Transportation,3,Afternoon,Rain,Granite,Partial,9,Minor
+4:45:47,Stope 3,Coal,Conveyor,Transportation,3,Afternoon,Fog,Granite,No,8,Minor
+9:40:28,Stope 3,Metal,None,Fall of Ground,14,Afternoon,N/A,Limestone,Yes,5,Moderate
+5:49:16,Tunnel 1,Metal,Haul Truck,Handling Materials,13,Day,Clear,Granite,Partial,5,Moderate
+23:33:32,Surface Area,Non-Metal,Conveyor,Explosion,2,Day,Clear,Shale,No,5,Severe
+7:20:09,Stope 3,Metal,Drill,Handling Materials,1,Afternoon,Rain,Shale,Partial,5,Minor
+17:38:27,Tunnel 1,Coal,Drill,Gas Leak,9,Afternoon,Snow,Shale,Yes,4,Severe
+11:02:41,Tunnel 1,Coal,Conveyor,Explosion,27,Day,N/A,N/A,Partial,5,Fatal
+0:54:56,Tunnel 1,Coal,None,Explosion,26,Day,Fog,Sandstone,No,6,Moderate
+23:53:40,Tunnel 1,Non-Metal,Conveyor,Transportation,9,Day,N/A,Sandstone,Partial,2,Moderate
+15:07:39,Shaft A,Non-Metal,Conveyor,Fall of Ground,19,Night,N/A,N/A,No,10,Moderate
+5:23:10,Stope 3,Coal,None,Fire,28,Afternoon,Fog,Granite,Partial,9,Minor
+13:18:54,Drift 2,Non-Metal,Haul Truck,Explosion,3,Afternoon,Fog,Shale,Yes,3,Fatal
+6:38:52,Shaft A,Coal,Haul Truck,Fall of Ground,22,Afternoon,Snow,N/A,Partial,3,Moderate
+20:48:32,Drift 2,Metal,Haul Truck,Fall of Ground,15,Afternoon,N/A,N/A,Partial,1,Minor
+0:57:33,Tunnel 1,Coal,None,Gas Leak,12,Night,Fog,Sandstone,No,9,Minor
+4:21:11,Shaft A,Non-Metal,Loader,Fall of Ground,26,Afternoon,Clear,Sandstone,Yes,2,Minor
+21:02:39,Tunnel 1,Non-Metal,None,Fire,24,Day,Fog,Granite,Partial,0,Moderate
+5:04:17,Tunnel 1,Metal,Loader,Explosion,6,Afternoon,Fog,N/A,Yes,8,Severe
+14:21:11,Tunnel 1,Metal,Loader,Transportation,24,Day,Fog,Granite,Yes,9,Minor
+8:38:36,Drift 2,Metal,Drill,Fire,22,Afternoon,N/A,N/A,Yes,2,Moderate
+0:12:41,Tunnel 1,Metal,None,Equipment Failure,21,Day,N/A,N/A,Yes,10,Minor
+21:00:18,Shaft A,Metal,None,Equipment Failure,7,Night,Rain,Limestone,No,5,Moderate
+12:14:05,Tunnel 1,Coal,Haul Truck,Transportation,8,Day,Rain,N/A,Partial,5,Minor
+12:45:05,Shaft A,Non-Metal,Drill,Fall of Ground,10,Day,N/A,Limestone,Partial,4,Minor
+9:15:58,Tunnel 1,Non-Metal,Drill,Fire,10,Night,N/A,N/A,Yes,8,Moderate
+6:05:00,Stope 3,Non-Metal,None,Explosion,8,Afternoon,Rain,Granite,Yes,5,Moderate
+15:06:06,Stope 3,Non-Metal,Haul Truck,Fire,4,Afternoon,Snow,Shale,No,10,Minor
+18:49:15,Shaft A,Metal,Haul Truck,Handling Materials,23,Day,N/A,Granite,Yes,4,Minor
+8:13:16,Stope 3,Non-Metal,Loader,Gas Leak,21,Afternoon,N/A,Shale,Yes,0,Severe
+9:39:42,Shaft A,Coal,Drill,Transportation,23,Afternoon,N/A,Granite,Yes,7,Minor
+15:10:37,Stope 3,Coal,None,Explosion,14,Night,Snow,Shale,No,2,Moderate
+20:59:17,Drift 2,Metal,Conveyor,Transportation,7,Night,Clear,Granite,Yes,2,Moderate
+21:02:15,Shaft A,Non-Metal,Haul Truck,Handling Materials,11,Night,Snow,Sandstone,Yes,10,Moderate
+18:21:00,Stope 3,Non-Metal,Loader,Fall of Ground,10,Day,Clear,Granite,No,3,Moderate
+3:29:14,Drift 2,Coal,Haul Truck,Fire,30,Afternoon,Clear,Granite,No,7,Minor
+8:19:08,Stope 3,Coal,Loader,Transportation,29,Night,N/A,Sandstone,Partial,9,Minor
+0:47:29,Surface Area,Non-Metal,Loader,Fire,5,Day,Snow,N/A,Partial,2,Moderate
+8:01:23,Tunnel 1,Non-Metal,Conveyor,Explosion,4,Day,Fog,Shale,Yes,1,Severe
+17:51:31,Tunnel 1,Non-Metal,Conveyor,Handling Materials,14,Afternoon,Rain,Limestone,Partial,5,Moderate
+8:14:02,Stope 3,Non-Metal,None,Gas Leak,23,Day,Clear,Shale,No,0,Minor
+8:24:13,Surface Area,Metal,Drill,Handling Materials,18,Night,Clear,Sandstone,Partial,10,Minor
+13:02:40,Drift 2,Non-Metal,Loader,Fire,26,Day,N/A,Sandstone,Yes,3,Minor
+2:49:19,Stope 3,Non-Metal,Drill,Equipment Failure,9,Day,Rain,Granite,No,8,Severe
+16:44:36,Shaft A,Non-Metal,Haul Truck,Fall of Ground,24,Afternoon,Rain,N/A,No,5,Moderate
+19:40:36,Surface Area,Metal,Loader,Fire,19,Day,Snow,Limestone,Yes,4,Moderate
+18:44:53,Stope 3,Non-Metal,Loader,Fall of Ground,23,Night,Snow,Shale,No,5,Moderate
+20:02:17,Drift 2,Non-Metal,Conveyor,Explosion,13,Night,Clear,Shale,No,10,Severe
+11:54:19,Shaft A,Coal,Haul Truck,Equipment Failure,9,Afternoon,Snow,Shale,No,1,Severe
+7:04:39,Tunnel 1,Non-Metal,None,Gas Leak,19,Night,Fog,Sandstone,No,5,Minor
+1:47:40,Stope 3,Coal,Drill,Fall of Ground,28,Day,Rain,Sandstone,Partial,7,Severe
+14:44:35,Shaft A,Non-Metal,Haul Truck,Gas Leak,15,Night,Rain,Limestone,No,9,Severe
+4:12:27,Tunnel 1,Coal,None,Fire,6,Afternoon,Clear,Sandstone,No,1,Moderate
+6:36:47,Stope 3,Coal,Conveyor,Fire,3,Night,Rain,Limestone,No,6,Moderate
+18:55:02,Stope 3,Non-Metal,None,Explosion,5,Night,N/A,Granite,Yes,3,Minor
+11:27:21,Surface Area,Metal,Loader,Explosion,8,Day,Clear,Limestone,Yes,6,Severe
+17:55:03,Surface Area,Metal,Haul Truck,Gas Leak,17,Afternoon,Rain,N/A,Yes,4,Severe
+19:19:31,Drift 2,Non-Metal,Drill,Fire,21,Afternoon,Fog,Sandstone,Partial,1,Minor
+16:58:49,Surface Area,Non-Metal,Drill,Transportation,27,Afternoon,Clear,Shale,Partial,2,Moderate
+16:50:59,Tunnel 1,Coal,Drill,Fall of Ground,14,Night,N/A,Granite,Partial,0,Moderate
+5:43:36,Shaft A,Metal,Conveyor,Transportation,17,Afternoon,Snow,Granite,Partial,3,Minor
+13:57:29,Drift 2,Non-Metal,Conveyor,Fall of Ground,23,Day,N/A,N/A,No,3,Moderate
+6:29:48,Surface Area,Metal,Haul Truck,Equipment Failure,14,Night,Fog,Shale,Yes,4,Minor
+21:18:50,Surface Area,Non-Metal,Drill,Equipment Failure,13,Afternoon,Snow,Sandstone,No,10,Moderate
+22:21:19,Stope 3,Non-Metal,Conveyor,Handling Materials,16,Afternoon,Clear,Shale,No,3,Moderate
+7:45:25,Stope 3,Non-Metal,Loader,Gas Leak,3,Afternoon,Rain,Sandstone,No,6,Fatal
+22:58:52,Drift 2,Metal,Loader,Equipment Failure,20,Night,N/A,Shale,Partial,3,Moderate
+2:09:09,Shaft A,Coal,None,Fall of Ground,12,Afternoon,N/A,N/A,Yes,6,Moderate
+11:51:16,Drift 2,Metal,Drill,Explosion,10,Day,Snow,Shale,Partial,4,Severe
+10:53:46,Stope 3,Metal,Drill,Fire,23,Night,N/A,N/A,Yes,1,Moderate
+14:12:10,Tunnel 1,Metal,Drill,Handling Materials,5,Day,Rain,Limestone,Yes,0,Moderate
+7:23:46,Shaft A,Coal,Loader,Handling Materials,0,Day,N/A,Granite,Yes,3,Minor
+6:22:59,Shaft A,Non-Metal,Drill,Gas Leak,4,Afternoon,Snow,Shale,Yes,7,Fatal
+20:04:45,Stope 3,Coal,None,Gas Leak,18,Afternoon,Rain,Limestone,Yes,1,Minor
+14:21:15,Stope 3,Non-Metal,Drill,Equipment Failure,21,Afternoon,Fog,Limestone,Yes,5,Minor
+23:55:14,Shaft A,Non-Metal,Haul Truck,Fall of Ground,8,Night,Clear,Sandstone,Partial,3,Moderate
+5:02:58,Tunnel 1,Coal,None,Explosion,4,Afternoon,Fog,Granite,Yes,0,Moderate
+12:52:03,Shaft A,Coal,Drill,Transportation,18,Night,Fog,N/A,Yes,8,Minor
+17:03:20,Shaft A,Coal,Drill,Fire,20,Afternoon,N/A,Granite,No,9,Minor
+0:24:38,Surface Area,Coal,Loader,Fire,23,Day,Snow,N/A,Yes,6,Minor
+17:25:34,Shaft A,Coal,Loader,Gas Leak,2,Night,N/A,Sandstone,Partial,3,Severe
+11:09:29,Tunnel 1,Coal,None,Equipment Failure,17,Afternoon,Rain,Limestone,Partial,1,Moderate
+0:55:54,Surface Area,Coal,Drill,Explosion,5,Day,Snow,Sandstone,Yes,2,Fatal
+16:04:45,Drift 2,Non-Metal,Conveyor,Gas Leak,1,Night,Rain,Shale,Yes,2,Fatal
+6:00:49,Shaft A,Metal,Conveyor,Equipment Failure,15,Day,Clear,Limestone,Yes,7,Minor
+4:23:38,Drift 2,Non-Metal,Conveyor,Explosion,23,Night,Rain,N/A,Partial,8,Fatal
+6:15:35,Surface Area,Non-Metal,Drill,Fall of Ground,8,Night,Clear,Granite,Partial,2,Minor
+12:19:58,Surface Area,Metal,Haul Truck,Explosion,7,Day,Fog,N/A,Partial,5,Severe
+9:27:55,Stope 3,Non-Metal,Drill,Equipment Failure,27,Day,Snow,Limestone,Partial,1,Minor
+14:40:53,Shaft A,Non-Metal,None,Fire,4,Night,Clear,N/A,Partial,7,Minor
+19:25:41,Drift 2,Non-Metal,Conveyor,Transportation,7,Afternoon,N/A,Shale,No,5,Moderate
+16:42:56,Shaft A,Non-Metal,Drill,Fall of Ground,25,Night,N/A,N/A,Yes,8,Moderate
+1:03:20,Shaft A,Coal,Haul Truck,Fire,14,Day,Fog,Limestone,Partial,3,Minor
+3:55:00,Tunnel 1,Metal,Drill,Gas Leak,2,Day,Fog,N/A,Partial,3,Fatal
+3:59:12,Shaft A,Coal,Haul Truck,Fire,12,Afternoon,Snow,Sandstone,No,6,Moderate
+3:31:12,Drift 2,Metal,Drill,Equipment Failure,1,Afternoon,Snow,Sandstone,Partial,2,Minor
+16:32:02,Shaft A,Metal,Drill,Fall of Ground,11,Afternoon,Rain,N/A,No,0,Minor
+6:40:42,Stope 3,Non-Metal,Conveyor,Fall of Ground,12,Night,Rain,Shale,Yes,6,Moderate
+11:08:49,Drift 2,Metal,Haul Truck,Handling Materials,3,Day,N/A,Granite,Yes,0,Moderate
+4:43:38,Shaft A,Coal,None,Handling Materials,13,Day,Fog,Sandstone,No,1,Moderate
+12:54:35,Stope 3,Coal,Conveyor,Handling Materials,25,Afternoon,N/A,N/A,Yes,6,Minor
+9:53:51,Drift 2,Non-Metal,Conveyor,Explosion,25,Night,Snow,N/A,Partial,4,Severe
+13:46:42,Surface Area,Non-Metal,Loader,Fall of Ground,15,Night,Snow,Granite,Yes,1,Moderate
+3:13:12,Drift 2,Non-Metal,Haul Truck,Explosion,23,Night,Rain,Limestone,Yes,0,Severe
+13:22:09,Shaft A,Metal,None,Fall of Ground,11,Night,N/A,N/A,Partial,3,Minor
+6:43:09,Surface Area,Coal,Conveyor,Transportation,26,Afternoon,Fog,Sandstone,No,0,Moderate
+22:32:10,Tunnel 1,Non-Metal,None,Explosion,24,Afternoon,N/A,Sandstone,Partial,5,Moderate
+22:15:50,Shaft A,Non-Metal,None,Equipment Failure,19,Night,Rain,Sandstone,Yes,0,Moderate
+23:15:00,Stope 3,Coal,Loader,Equipment Failure,19,Afternoon,N/A,Shale,Partial,3,Moderate
+11:06:38,Tunnel 1,Coal,Drill,Explosion,10,Night,Rain,N/A,No,1,Severe
+17:42:09,Stope 3,Coal,Loader,Transportation,6,Day,Rain,Granite,Yes,0,Minor
+15:11:54,Stope 3,Non-Metal,Loader,Gas Leak,22,Night,N/A,Limestone,Yes,7,Severe
+15:57:19,Tunnel 1,Coal,Loader,Transportation,5,Afternoon,Snow,Granite,No,10,Minor
+10:06:58,Drift 2,Coal,None,Fall of Ground,30,Day,Fog,Sandstone,Partial,9,Moderate
+16:29:58,Tunnel 1,Metal,Loader,Handling Materials,4,Afternoon,N/A,Sandstone,Yes,5,Minor
+12:28:36,Tunnel 1,Non-Metal,Haul Truck,Handling Materials,18,Afternoon,Fog,Sandstone,Partial,10,Moderate
+11:11:38,Tunnel 1,Metal,Haul Truck,Handling Materials,27,Day,Fog,Limestone,Yes,9,Minor
+11:43:47,Drift 2,Coal,None,Handling Materials,1,Day,Clear,Granite,Yes,8,Moderate
+6:49:15,Drift 2,Metal,Drill,Transportation,29,Night,N/A,Limestone,No,0,Minor
+17:34:05,Shaft A,Coal,Loader,Fire,1,Afternoon,Snow,Granite,Yes,8,Minor
+8:05:08,Surface Area,Metal,Haul Truck,Explosion,12,Day,Snow,N/A,No,1,Fatal
+22:15:53,Surface Area,Metal,Drill,Fire,10,Night,Snow,Granite,Partial,7,Moderate
+13:47:26,Surface Area,Non-Metal,None,Fall of Ground,8,Afternoon,Clear,Limestone,No,8,Severe
+7:06:55,Stope 3,Non-Metal,Conveyor,Explosion,27,Day,Snow,Granite,Partial,0,Severe
+20:28:16,Surface Area,Metal,Conveyor,Handling Materials,3,Night,Fog,N/A,Yes,7,Moderate
+10:31:40,Stope 3,Coal,Loader,Equipment Failure,12,Day,N/A,Limestone,Yes,8,Minor
+12:47:38,Stope 3,Coal,Loader,Gas Leak,27,Day,Rain,Shale,Partial,5,Severe
+2:49:52,Shaft A,Non-Metal,Haul Truck,Explosion,6,Afternoon,Rain,Limestone,Partial,1,Severe
+14:19:01,Tunnel 1,Coal,Conveyor,Fall of Ground,25,Night,Rain,Shale,No,0,Minor
+20:08:27,Stope 3,Metal,None,Transportation,9,Night,Fog,Limestone,Yes,6,Moderate
+5:17:38,Surface Area,Non-Metal,Haul Truck,Fall of Ground,3,Day,Clear,N/A,Yes,3,Moderate
+1:26:37,Tunnel 1,Non-Metal,Conveyor,Fire,9,Day,N/A,Limestone,No,9,Moderate
+0:33:29,Drift 2,Coal,Conveyor,Explosion,21,Day,Fog,Granite,Partial,9,Severe
+18:20:29,Tunnel 1,Non-Metal,Conveyor,Explosion,6,Night,Rain,Sandstone,Yes,7,Fatal
+4:52:56,Shaft A,Metal,Loader,Transportation,4,Afternoon,Snow,Shale,No,3,Minor
+12:16:05,Drift 2,Metal,Drill,Gas Leak,3,Night,Snow,Sandstone,No,1,Severe
+20:13:32,Drift 2,Metal,Loader,Handling Materials,26,Day,Rain,N/A,Yes,9,Minor
+10:08:26,Tunnel 1,Metal,Haul Truck,Fire,20,Afternoon,N/A,N/A,No,9,Moderate
+0:18:28,Drift 2,Metal,Haul Truck,Explosion,6,Afternoon,N/A,N/A,Yes,7,Fatal
+4:57:42,Surface Area,Non-Metal,Loader,Equipment Failure,16,Night,Snow,Sandstone,Partial,4,Moderate
+10:52:17,Shaft A,Metal,Drill,Transportation,22,Night,Rain,Limestone,Partial,0,Moderate
+18:31:09,Shaft A,Non-Metal,Drill,Handling Materials,4,Afternoon,Clear,Shale,Partial,6,Moderate
+13:00:05,Surface Area,Coal,Conveyor,Fire,15,Day,N/A,N/A,Yes,3,Moderate
+18:13:42,Shaft A,Non-Metal,Haul Truck,Gas Leak,8,Day,Rain,Granite,Partial,2,Fatal
+23:34:40,Shaft A,Metal,None,Transportation,18,Day,Fog,Limestone,No,6,Minor
+19:45:41,Shaft A,Metal,Loader,Explosion,29,Afternoon,N/A,N/A,No,3,Fatal
+0:16:41,Drift 2,Metal,Haul Truck,Fall of Ground,7,Afternoon,Fog,Granite,Yes,1,Moderate
+0:35:56,Tunnel 1,Non-Metal,Conveyor,Fall of Ground,26,Afternoon,Rain,N/A,Partial,3,Minor
+12:45:15,Tunnel 1,Coal,Loader,Equipment Failure,26,Night,N/A,Granite,No,10,Severe
+0:01:32,Shaft A,Coal,Loader,Explosion,19,Afternoon,Snow,Granite,Yes,6,Fatal
+16:58:42,Shaft A,Coal,Haul Truck,Gas Leak,13,Afternoon,Fog,Sandstone,Yes,3,Severe
+20:15:25,Stope 3,Non-Metal,None,Gas Leak,6,Night,Fog,Sandstone,No,10,Moderate
+14:25:34,Tunnel 1,Coal,Drill,Explosion,20,Afternoon,Fog,Granite,Yes,1,Severe
+3:33:09,Tunnel 1,Non-Metal,None,Handling Materials,18,Afternoon,Rain,Sandstone,Yes,5,Minor
+14:40:13,Drift 2,Non-Metal,Conveyor,Fire,8,Afternoon,N/A,N/A,Yes,6,Moderate
+20:36:18,Tunnel 1,Non-Metal,Drill,Handling Materials,21,Day,N/A,Shale,Partial,0,Minor
+15:05:12,Stope 3,Non-Metal,Haul Truck,Gas Leak,28,Afternoon,Rain,Limestone,Partial,3,Fatal
+5:03:37,Stope 3,Metal,Drill,Fire,11,Afternoon,N/A,N/A,Yes,10,Moderate
+14:42:03,Surface Area,Metal,Drill,Gas Leak,16,Afternoon,Clear,Granite,No,9,Severe
+18:46:15,Shaft A,Coal,Conveyor,Explosion,26,Night,Clear,Granite,Yes,1,Fatal
+0:07:27,Drift 2,Coal,Drill,Explosion,30,Afternoon,Rain,Sandstone,No,0,Severe
+4:24:39,Drift 2,Non-Metal,Haul Truck,Gas Leak,5,Night,Snow,Sandstone,Partial,6,Fatal
+1:24:45,Shaft A,Metal,Conveyor,Gas Leak,0,Afternoon,N/A,Granite,Partial,5,Severe
+7:34:34,Shaft A,Non-Metal,Loader,Transportation,0,Night,Snow,Granite,No,7,Minor
+5:25:44,Drift 2,Metal,None,Equipment Failure,27,Afternoon,N/A,Granite,Yes,7,Minor
+23:01:10,Drift 2,Coal,Drill,Handling Materials,26,Day,Snow,Granite,Yes,10,Minor
+21:11:18,Stope 3,Coal,Haul Truck,Fall of Ground,16,Afternoon,Snow,Granite,No,3,Moderate
+8:32:56,Stope 3,Metal,Conveyor,Handling Materials,8,Day,Rain,N/A,No,1,Moderate
+0:49:54,Tunnel 1,Coal,Haul Truck,Fall of Ground,27,Night,Snow,Sandstone,Partial,9,Severe
+12:07:20,Surface Area,Metal,Conveyor,Handling Materials,3,Afternoon,Snow,Shale,Yes,3,Moderate
+0:26:20,Surface Area,Coal,Loader,Fall of Ground,17,Afternoon,Fog,Sandstone,Partial,10,Moderate
+18:42:42,Shaft A,Coal,Drill,Explosion,29,Night,Rain,Sandstone,Partial,10,Fatal
+3:39:22,Surface Area,Non-Metal,None,Transportation,19,Afternoon,Clear,Limestone,No,3,Moderate
+13:40:03,Drift 2,Non-Metal,Loader,Gas Leak,5,Day,Rain,Limestone,Partial,10,Severe
+19:05:49,Tunnel 1,Metal,Drill,Gas Leak,5,Afternoon,Rain,N/A,No,7,Fatal
+8:05:27,Tunnel 1,Coal,None,Explosion,17,Afternoon,N/A,Granite,Yes,5,Minor
+0:04:30,Shaft A,Non-Metal,Haul Truck,Handling Materials,9,Day,Snow,Shale,Partial,8,Moderate
+4:26:59,Shaft A,Non-Metal,Haul Truck,Transportation,2,Day,N/A,Granite,Partial,0,Moderate
+0:08:14,Stope 3,Metal,Haul Truck,Gas Leak,30,Day,Rain,Sandstone,Partial,8,Severe
+6:06:09,Shaft A,Metal,Loader,Fire,21,Night,N/A,Limestone,No,0,Minor
+8:25:50,Stope 3,Non-Metal,Haul Truck,Explosion,25,Day,Snow,Shale,No,7,Fatal
+5:54:58,Tunnel 1,Non-Metal,Loader,Transportation,17,Afternoon,Snow,N/A,Yes,2,Moderate
+22:10:04,Drift 2,Non-Metal,None,Gas Leak,6,Afternoon,Snow,Limestone,Partial,1,Moderate
+21:05:46,Drift 2,Metal,Drill,Explosion,21,Day,Clear,Granite,No,9,Fatal
+3:14:22,Tunnel 1,Coal,None,Transportation,3,Afternoon,N/A,Limestone,Partial,7,Moderate
+17:00:24,Stope 3,Non-Metal,Drill,Transportation,10,Night,Clear,Granite,Yes,9,Moderate
+15:13:02,Tunnel 1,Coal,Loader,Explosion,5,Day,Snow,Limestone,No,4,Severe
+1:11:17,Tunnel 1,Coal,Drill,Equipment Failure,8,Day,Snow,Shale,No,5,Moderate
+0:22:14,Surface Area,Coal,Drill,Transportation,27,Day,Fog,Limestone,No,10,Minor
+11:56:04,Shaft A,Metal,Conveyor,Gas Leak,28,Day,Clear,Shale,No,7,Severe
+16:23:29,Tunnel 1,Coal,Drill,Equipment Failure,22,Night,N/A,N/A,Partial,7,Moderate
+1:05:17,Stope 3,Metal,Loader,Fall of Ground,9,Night,Fog,Sandstone,No,1,Moderate
+9:17:42,Tunnel 1,Coal,Loader,Transportation,4,Day,N/A,Shale,Yes,2,Moderate
+1:17:28,Tunnel 1,Metal,Conveyor,Explosion,12,Night,Clear,Granite,Yes,0,Severe
+15:30:14,Tunnel 1,Non-Metal,Drill,Fall of Ground,9,Night,Clear,N/A,No,8,Severe
+1:50:31,Stope 3,Non-Metal,Loader,Gas Leak,20,Afternoon,Rain,Shale,No,5,Fatal
+9:54:58,Tunnel 1,Metal,Loader,Explosion,11,Afternoon,Rain,Sandstone,No,0,Fatal
+22:26:38,Surface Area,Metal,None,Transportation,14,Day,Rain,Limestone,Partial,3,Minor
+12:10:32,Shaft A,Non-Metal,None,Equipment Failure,13,Afternoon,Snow,Sandstone,Partial,0,Minor
+8:27:27,Tunnel 1,Metal,Conveyor,Gas Leak,29,Afternoon,N/A,Shale,Partial,1,Severe
+1:31:37,Stope 3,Metal,Conveyor,Equipment Failure,20,Night,N/A,Sandstone,Yes,5,Minor
+4:34:53,Drift 2,Coal,Conveyor,Explosion,21,Night,N/A,Sandstone,Partial,6,Severe
+15:44:08,Surface Area,Non-Metal,Conveyor,Handling Materials,18,Afternoon,Rain,Shale,No,5,Minor
+10:13:33,Surface Area,Non-Metal,Loader,Fire,11,Afternoon,Snow,Sandstone,Partial,5,Moderate
+20:29:22,Stope 3,Coal,Drill,Equipment Failure,8,Afternoon,Rain,Limestone,No,6,Moderate
+2:09:13,Tunnel 1,Non-Metal,None,Gas Leak,25,Afternoon,Clear,N/A,Partial,4,Moderate
+10:04:48,Tunnel 1,Metal,Haul Truck,Fire,11,Day,Rain,N/A,No,6,Minor
+10:36:50,Drift 2,Metal,Conveyor,Fall of Ground,30,Afternoon,Snow,Limestone,No,6,Severe
+6:41:34,Surface Area,Coal,Drill,Equipment Failure,0,Day,N/A,Sandstone,Partial,8,Moderate
+3:46:37,Drift 2,Coal,Haul Truck,Transportation,21,Night,N/A,Granite,No,9,Minor
+4:50:23,Stope 3,Non-Metal,Drill,Transportation,30,Day,Clear,Shale,No,7,Moderate
+14:49:14,Shaft A,Metal,Conveyor,Transportation,9,Day,Snow,Shale,Yes,5,Minor
+0:51:07,Shaft A,Non-Metal,Conveyor,Equipment Failure,24,Night,N/A,Limestone,Yes,6,Minor
+19:24:13,Stope 3,Non-Metal,Drill,Explosion,8,Night,N/A,N/A,No,4,Severe
+20:34:54,Shaft A,Metal,None,Explosion,10,Night,Clear,Limestone,No,3,Moderate
+9:09:16,Surface Area,Metal,Loader,Handling Materials,12,Day,Fog,Limestone,Partial,3,Moderate
+5:55:01,Shaft A,Metal,Drill,Handling Materials,10,Afternoon,Snow,Shale,No,4,Moderate
+19:38:37,Stope 3,Coal,Haul Truck,Explosion,27,Day,Clear,N/A,No,3,Severe
+3:07:01,Surface Area,Coal,None,Fire,8,Afternoon,Clear,Sandstone,Partial,1,Moderate
+10:01:08,Drift 2,Non-Metal,None,Fall of Ground,2,Night,Fog,Limestone,Partial,0,Moderate
+10:41:42,Stope 3,Metal,None,Fall of Ground,3,Night,Rain,Sandstone,Partial,9,Moderate
+18:34:43,Tunnel 1,Non-Metal,Drill,Fire,18,Afternoon,Fog,Granite,No,3,Minor
+18:11:45,Tunnel 1,Metal,Loader,Equipment Failure,27,Day,N/A,Granite,Partial,2,Minor
+22:48:53,Shaft A,Non-Metal,Conveyor,Gas Leak,17,Night,Fog,Limestone,No,8,Severe
+12:37:35,Drift 2,Non-Metal,Conveyor,Transportation,1,Day,Rain,Shale,Partial,0,Moderate
+14:02:23,Stope 3,Coal,Conveyor,Handling Materials,15,Day,Snow,Limestone,No,7,Minor
+21:51:22,Drift 2,Non-Metal,None,Transportation,25,Night,Clear,Shale,Yes,3,Moderate
+16:20:11,Tunnel 1,Coal,Conveyor,Transportation,21,Day,Snow,Limestone,Yes,2,Minor
+6:26:34,Stope 3,Non-Metal,None,Equipment Failure,22,Night,N/A,N/A,No,2,Moderate
+12:45:51,Tunnel 1,Metal,Loader,Transportation,7,Afternoon,Snow,Granite,No,0,Minor
+18:23:17,Surface Area,Coal,Conveyor,Explosion,15,Night,Fog,Limestone,No,8,Fatal
+2:37:57,Tunnel 1,Metal,Conveyor,Explosion,11,Afternoon,Clear,Limestone,Yes,6,Severe
+7:25:50,Surface Area,Metal,Drill,Fire,20,Afternoon,Clear,Sandstone,Yes,0,Moderate
+19:20:54,Drift 2,Coal,Loader,Equipment Failure,13,Day,Clear,Sandstone,No,1,Severe
+3:28:25,Drift 2,Metal,Drill,Fall of Ground,22,Day,Fog,N/A,Partial,5,Minor
+17:04:35,Surface Area,Coal,None,Equipment Failure,13,Afternoon,N/A,Sandstone,Partial,1,Minor
+2:47:08,Drift 2,Non-Metal,Drill,Fall of Ground,13,Day,Rain,Shale,Partial,4,Minor
+14:50:15,Surface Area,Metal,None,Equipment Failure,0,Night,N/A,Shale,No,7,Severe
+15:39:51,Shaft A,Metal,Haul Truck,Explosion,13,Afternoon,Rain,Sandstone,Partial,0,Fatal
+17:38:52,Surface Area,Non-Metal,Haul Truck,Handling Materials,4,Night,Clear,Sandstone,No,2,Moderate
+13:08:01,Shaft A,Non-Metal,Conveyor,Explosion,30,Night,Clear,Granite,Partial,9,Fatal
+5:51:43,Stope 3,Non-Metal,Conveyor,Explosion,18,Night,Fog,Shale,No,10,Fatal
+8:08:19,Shaft A,Non-Metal,Loader,Equipment Failure,2,Day,Rain,Limestone,Partial,4,Minor
+3:15:43,Stope 3,Coal,Drill,Fall of Ground,25,Afternoon,N/A,N/A,Partial,2,Minor
+3:45:13,Surface Area,Metal,Loader,Fire,16,Day,N/A,Limestone,No,8,Minor
+12:34:12,Drift 2,Metal,Drill,Fall of Ground,28,Day,Clear,Shale,Yes,1,Moderate
+7:34:37,Tunnel 1,Non-Metal,Haul Truck,Explosion,30,Night,Snow,Sandstone,No,0,Severe
+5:05:32,Tunnel 1,Coal,Conveyor,Gas Leak,5,Afternoon,Snow,Sandstone,Yes,6,Severe
+13:12:06,Surface Area,Non-Metal,Haul Truck,Handling Materials,4,Day,N/A,Limestone,Yes,5,Minor
+17:47:19,Stope 3,Non-Metal,None,Transportation,6,Day,Rain,Shale,Yes,3,Minor
+15:21:59,Stope 3,Non-Metal,Loader,Fire,7,Day,Rain,Sandstone,No,4,Minor
+23:36:50,Shaft A,Coal,Haul Truck,Transportation,19,Afternoon,Snow,Granite,No,1,Moderate
+17:03:37,Tunnel 1,Coal,Conveyor,Transportation,22,Day,Fog,Sandstone,Yes,0,Moderate
+21:36:33,Drift 2,Metal,Haul Truck,Transportation,10,Afternoon,Clear,Sandstone,Yes,1,Minor
+0:46:38,Surface Area,Coal,Drill,Explosion,1,Day,Snow,Shale,Partial,1,Fatal
+11:34:34,Surface Area,Coal,Haul Truck,Explosion,25,Afternoon,Rain,Granite,Partial,4,Severe
+21:36:39,Shaft A,Non-Metal,Conveyor,Transportation,6,Day,Clear,Shale,No,9,Minor
+19:53:53,Stope 3,Coal,None,Transportation,24,Afternoon,N/A,Limestone,No,0,Minor
+19:30:16,Surface Area,Coal,None,Gas Leak,0,Night,Rain,Limestone,No,1,Moderate
+3:17:12,Surface Area,Coal,Haul Truck,Explosion,21,Afternoon,N/A,Sandstone,No,0,Severe
+10:18:48,Surface Area,Coal,Conveyor,Equipment Failure,25,Night,Rain,Shale,Yes,4,Minor
+10:04:11,Drift 2,Metal,None,Fire,16,Night,N/A,Limestone,No,3,Minor
+21:44:59,Drift 2,Non-Metal,Loader,Gas Leak,25,Night,Clear,Granite,Yes,9,Fatal
+13:07:48,Drift 2,Non-Metal,Conveyor,Gas Leak,10,Afternoon,Rain,Granite,Partial,5,Severe
+17:02:08,Surface Area,Coal,None,Gas Leak,15,Afternoon,Snow,N/A,No,5,Moderate
+22:13:42,Shaft A,Metal,Drill,Transportation,14,Night,Clear,Granite,Partial,3,Moderate
+19:29:55,Surface Area,Metal,None,Handling Materials,1,Afternoon,Fog,Limestone,No,4,Minor
+7:52:07,Stope 3,Non-Metal,Conveyor,Handling Materials,30,Afternoon,N/A,Sandstone,Partial,8,Minor
+2:45:10,Drift 2,Coal,Conveyor,Handling Materials,8,Afternoon,Fog,N/A,Yes,4,Minor
+23:42:16,Drift 2,Coal,Loader,Transportation,27,Day,Snow,Granite,No,6,Moderate
+22:37:24,Drift 2,Metal,None,Explosion,12,Day,Snow,N/A,No,8,Minor
+4:02:07,Stope 3,Coal,Loader,Transportation,26,Night,N/A,Shale,Yes,3,Minor
+0:31:48,Surface Area,Coal,Drill,Fall of Ground,26,Day,Fog,Limestone,No,6,Moderate
+9:25:24,Shaft A,Metal,Loader,Explosion,20,Day,Rain,Sandstone,No,1,Fatal
+1:29:20,Tunnel 1,Non-Metal,Drill,Equipment Failure,9,Night,Snow,Limestone,No,2,Severe
+12:31:58,Drift 2,Coal,Haul Truck,Transportation,21,Night,Rain,Granite,Partial,1,Minor
+19:29:21,Tunnel 1,Metal,Conveyor,Transportation,3,Day,Clear,Limestone,Yes,3,Moderate
+18:34:42,Shaft A,Coal,Drill,Transportation,25,Day,Clear,Limestone,Partial,1,Moderate
+13:00:36,Surface Area,Metal,Conveyor,Handling Materials,13,Night,Snow,Shale,No,7,Minor
+9:16:52,Tunnel 1,Coal,Conveyor,Explosion,28,Afternoon,N/A,Sandstone,Yes,5,Severe
+0:32:45,Stope 3,Metal,Conveyor,Fire,12,Day,Rain,Limestone,Yes,4,Minor
+22:31:11,Stope 3,Non-Metal,Haul Truck,Equipment Failure,18,Day,N/A,N/A,Partial,6,Minor
+19:16:20,Stope 3,Metal,Loader,Handling Materials,14,Day,Snow,Sandstone,Partial,0,Minor
+6:32:15,Drift 2,Coal,Conveyor,Fire,27,Day,Snow,Shale,Partial,4,Minor
+17:05:07,Tunnel 1,Metal,Loader,Transportation,27,Night,Snow,N/A,No,2,Moderate
+23:37:40,Tunnel 1,Coal,Drill,Explosion,8,Afternoon,N/A,Sandstone,No,2,Severe
+12:51:43,Stope 3,Metal,Haul Truck,Gas Leak,26,Afternoon,N/A,Limestone,Partial,2,Severe
+23:41:08,Shaft A,Non-Metal,Drill,Equipment Failure,6,Night,Clear,Sandstone,Yes,0,Moderate
+3:01:40,Shaft A,Coal,Haul Truck,Explosion,20,Afternoon,N/A,Sandstone,No,8,Severe
+2:52:24,Shaft A,Coal,Haul Truck,Fall of Ground,11,Afternoon,Fog,Shale,No,1,Minor
+5:15:26,Shaft A,Non-Metal,Loader,Handling Materials,13,Day,Rain,N/A,No,3,Moderate
+7:31:59,Shaft A,Non-Metal,Haul Truck,Gas Leak,27,Night,Snow,Limestone,No,10,Severe
+10:20:31,Surface Area,Metal,Haul Truck,Gas Leak,26,Afternoon,Rain,Sandstone,Yes,9,Severe
+5:05:33,Drift 2,Coal,Drill,Fall of Ground,25,Night,Fog,Limestone,Partial,1,Moderate
+6:00:57,Drift 2,Coal,None,Handling Materials,16,Night,Clear,Limestone,No,3,Moderate
+2:47:37,Stope 3,Coal,Loader,Handling Materials,21,Day,Clear,Sandstone,No,0,Moderate
+3:18:31,Surface Area,Coal,Loader,Equipment Failure,23,Afternoon,N/A,Sandstone,Partial,10,Minor
+20:35:43,Tunnel 1,Non-Metal,Drill,Equipment Failure,14,Afternoon,Snow,Shale,Partial,5,Moderate
+15:33:27,Stope 3,Coal,Haul Truck,Explosion,9,Afternoon,Snow,N/A,Yes,3,Fatal
+3:39:55,Shaft A,Metal,Conveyor,Explosion,29,Afternoon,N/A,Sandstone,No,2,Severe
+13:05:49,Stope 3,Coal,Conveyor,Explosion,14,Afternoon,Clear,Granite,Yes,4,Fatal
+21:02:43,Surface Area,Metal,Loader,Transportation,22,Afternoon,Snow,Granite,Partial,6,Minor
+20:04:33,Shaft A,Metal,Loader,Fall of Ground,28,Day,N/A,Shale,Yes,8,Moderate
+3:59:00,Stope 3,Metal,None,Transportation,17,Night,Clear,N/A,Yes,5,Minor
+3:04:23,Tunnel 1,Metal,Drill,Equipment Failure,9,Night,Snow,Limestone,Yes,10,Moderate
+14:13:26,Drift 2,Metal,Loader,Fire,27,Afternoon,N/A,Granite,No,10,Minor
+4:53:12,Stope 3,Coal,Haul Truck,Fall of Ground,5,Afternoon,Snow,Sandstone,Partial,8,Severe
+4:05:06,Drift 2,Non-Metal,None,Fall of Ground,22,Night,Fog,Sandstone,Partial,3,Minor
+11:25:57,Drift 2,Non-Metal,None,Transportation,4,Day,Clear,Shale,No,4,Moderate
+16:03:55,Drift 2,Non-Metal,Drill,Explosion,24,Day,Clear,N/A,Partial,9,Fatal
+22:32:54,Stope 3,Coal,None,Equipment Failure,23,Afternoon,Snow,Shale,Yes,0,Minor
+7:30:56,Tunnel 1,Non-Metal,Conveyor,Handling Materials,20,Day,Fog,Sandstone,No,4,Moderate
+6:30:58,Surface Area,Metal,Conveyor,Equipment Failure,11,Night,Fog,Limestone,Partial,9,Moderate
+1:22:25,Drift 2,Non-Metal,Conveyor,Transportation,14,Afternoon,Clear,Granite,No,2,Minor
+14:14:52,Tunnel 1,Metal,Loader,Handling Materials,24,Afternoon,N/A,N/A,Partial,9,Moderate
+1:31:44,Drift 2,Non-Metal,Haul Truck,Handling Materials,23,Afternoon,Clear,Sandstone,No,8,Minor
+15:00:54,Surface Area,Metal,Drill,Fire,3,Day,Clear,Limestone,Partial,10,Moderate
+1:23:08,Tunnel 1,Metal,None,Transportation,19,Night,N/A,Limestone,Partial,2,Moderate
+0:42:09,Stope 3,Non-Metal,Loader,Handling Materials,22,Afternoon,Rain,N/A,No,6,Moderate
+7:41:01,Shaft A,Non-Metal,None,Gas Leak,27,Night,Snow,N/A,Partial,3,Minor
+5:36:28,Drift 2,Coal,None,Fall of Ground,0,Day,Snow,Sandstone,No,10,Severe
+16:09:56,Stope 3,Coal,Conveyor,Explosion,17,Afternoon,Fog,Granite,Yes,2,Fatal
+1:56:57,Surface Area,Coal,Haul Truck,Equipment Failure,1,Day,Clear,N/A,Partial,7,Moderate
+10:13:38,Surface Area,Metal,Conveyor,Equipment Failure,11,Night,N/A,Shale,No,10,Moderate
+18:41:04,Shaft A,Non-Metal,Conveyor,Fall of Ground,18,Day,Fog,Shale,No,7,Moderate
+8:37:34,Shaft A,Non-Metal,None,Gas Leak,27,Afternoon,N/A,N/A,Yes,1,Minor
+14:34:18,Shaft A,Metal,Conveyor,Transportation,0,Day,N/A,Limestone,Partial,7,Minor
+20:27:10,Surface Area,Metal,Drill,Explosion,8,Afternoon,Clear,Limestone,No,5,Fatal
+4:02:54,Tunnel 1,Coal,Haul Truck,Fire,18,Day,Fog,Sandstone,No,4,Minor
+23:40:16,Stope 3,Coal,Loader,Transportation,18,Afternoon,Rain,Shale,Yes,1,Moderate
+13:35:02,Surface Area,Non-Metal,Drill,Gas Leak,9,Day,Snow,N/A,Partial,4,Severe
+3:35:27,Tunnel 1,Coal,None,Explosion,25,Day,Clear,Shale,No,0,Minor
+8:13:48,Tunnel 1,Metal,Conveyor,Equipment Failure,20,Afternoon,Fog,Sandstone,No,0,Moderate
+20:31:25,Tunnel 1,Metal,Drill,Fire,26,Day,Clear,Sandstone,No,0,Moderate
+12:27:10,Stope 3,Coal,Haul Truck,Handling Materials,18,Afternoon,Rain,N/A,Partial,1,Minor
+17:04:38,Shaft A,Metal,None,Handling Materials,6,Afternoon,Snow,Shale,Yes,8,Moderate
+11:37:31,Tunnel 1,Coal,Haul Truck,Transportation,0,Night,Fog,Limestone,No,4,Minor
+11:19:42,Drift 2,Coal,Loader,Explosion,29,Night,Rain,Limestone,Yes,10,Severe
+16:30:58,Shaft A,Non-Metal,None,Equipment Failure,24,Afternoon,Rain,Shale,Yes,7,Minor
+15:37:10,Surface Area,Non-Metal,Haul Truck,Handling Materials,20,Night,Clear,Granite,Yes,5,Moderate
+18:19:11,Shaft A,Coal,Drill,Explosion,18,Night,Rain,Shale,No,1,Fatal
+17:38:32,Stope 3,Non-Metal,Conveyor,Handling Materials,3,Night,Snow,N/A,No,4,Minor
+7:17:41,Tunnel 1,Coal,Loader,Explosion,2,Night,N/A,Sandstone,No,5,Severe
+1:44:46,Stope 3,Non-Metal,Haul Truck,Handling Materials,12,Night,Fog,N/A,Yes,5,Minor
+22:16:41,Surface Area,Coal,Haul Truck,Transportation,16,Afternoon,Clear,Shale,Partial,5,Minor
+22:37:03,Stope 3,Non-Metal,Conveyor,Transportation,13,Day,Rain,Sandstone,No,2,Moderate
+7:24:58,Shaft A,Non-Metal,Haul Truck,Handling Materials,10,Day,N/A,Limestone,No,1,Moderate
+9:44:22,Drift 2,Non-Metal,None,Gas Leak,11,Night,Clear,Granite,Yes,10,Minor
+18:21:14,Tunnel 1,Non-Metal,Conveyor,Fire,19,Night,Rain,Sandstone,Yes,4,Minor
+20:23:02,Surface Area,Non-Metal,Haul Truck,Gas Leak,10,Night,Clear,Granite,Yes,4,Severe
+3:12:00,Drift 2,Coal,Loader,Fire,19,Night,Clear,Limestone,Yes,6,Moderate
+19:03:10,Stope 3,Coal,Drill,Transportation,30,Night,Rain,N/A,Yes,4,Moderate
+11:37:55,Stope 3,Coal,Drill,Transportation,11,Night,Fog,Shale,Yes,7,Minor
+19:11:57,Surface Area,Coal,Loader,Transportation,30,Night,Fog,Sandstone,No,10,Moderate
+18:27:56,Stope 3,Metal,None,Fall of Ground,19,Day,Fog,Limestone,No,5,Minor
+4:18:44,Drift 2,Coal,None,Fall of Ground,9,Night,N/A,Sandstone,Yes,10,Moderate
+0:28:51,Tunnel 1,Coal,Haul Truck,Transportation,0,Night,Snow,Sandstone,No,9,Moderate
+4:52:31,Tunnel 1,Non-Metal,Conveyor,Transportation,16,Afternoon,Fog,Limestone,No,10,Minor
+19:30:27,Shaft A,Metal,Conveyor,Explosion,23,Afternoon,Snow,Granite,Partial,9,Severe
+11:39:36,Drift 2,Non-Metal,Drill,Handling Materials,23,Night,Fog,Shale,Partial,10,Moderate
+10:03:45,Tunnel 1,Coal,Haul Truck,Equipment Failure,20,Afternoon,Rain,N/A,No,2,Severe
+3:04:46,Tunnel 1,Non-Metal,Haul Truck,Handling Materials,15,Night,N/A,N/A,No,10,Minor
+23:28:50,Stope 3,Coal,Loader,Gas Leak,26,Afternoon,Snow,Sandstone,Yes,6,Fatal
+8:30:13,Drift 2,Coal,Haul Truck,Explosion,10,Day,Snow,N/A,Yes,4,Fatal
+21:33:02,Stope 3,Non-Metal,Haul Truck,Gas Leak,16,Afternoon,Snow,Limestone,Yes,5,Severe
+11:55:08,Tunnel 1,Coal,Drill,Fire,4,Night,Snow,Shale,Yes,10,Moderate
+9:01:47,Shaft A,Coal,Conveyor,Explosion,8,Day,Clear,Limestone,No,3,Severe
+1:15:28,Stope 3,Coal,Conveyor,Equipment Failure,5,Afternoon,N/A,Sandstone,Partial,0,Minor
+16:40:01,Surface Area,Coal,Drill,Transportation,11,Afternoon,Clear,Shale,Partial,8,Minor
+20:16:59,Stope 3,Non-Metal,Loader,Fire,9,Night,N/A,Limestone,Yes,7,Minor
+10:58:20,Surface Area,Metal,Conveyor,Handling Materials,23,Afternoon,Fog,Granite,Yes,6,Moderate
+9:26:51,Stope 3,Metal,None,Fall of Ground,28,Night,Rain,Limestone,Yes,7,Moderate
+2:37:08,Shaft A,Coal,Loader,Explosion,25,Night,Fog,Limestone,No,8,Severe
+17:25:51,Stope 3,Non-Metal,Loader,Explosion,11,Day,N/A,Granite,No,1,Severe
+8:45:50,Drift 2,Coal,Haul Truck,Explosion,20,Night,Clear,N/A,Partial,0,Severe
+12:29:08,Stope 3,Non-Metal,Haul Truck,Fire,23,Day,Fog,Shale,No,2,Minor
+4:23:24,Shaft A,Non-Metal,None,Equipment Failure,19,Day,N/A,Sandstone,Yes,1,Minor
+4:04:53,Tunnel 1,Non-Metal,Loader,Equipment Failure,6,Day,N/A,Granite,Partial,3,Moderate
+10:54:25,Surface Area,Non-Metal,Conveyor,Fire,5,Afternoon,Clear,Sandstone,Partial,5,Moderate
+2:31:52,Drift 2,Non-Metal,Haul Truck,Equipment Failure,17,Day,Clear,Sandstone,Yes,8,Minor
+16:46:04,Surface Area,Non-Metal,Loader,Handling Materials,21,Day,Clear,Sandstone,Partial,2,Minor
+18:23:24,Surface Area,Non-Metal,None,Handling Materials,7,Day,Fog,Shale,Yes,5,Minor
+9:42:25,Shaft A,Coal,Loader,Transportation,6,Day,Rain,Shale,Yes,1,Minor
+16:01:24,Shaft A,Non-Metal,None,Explosion,30,Night,Clear,Shale,Yes,1,Minor
+7:15:52,Shaft A,Metal,Loader,Explosion,14,Afternoon,Fog,N/A,Yes,5,Severe
+18:22:18,Stope 3,Coal,None,Handling Materials,9,Day,Clear,Granite,Yes,7,Moderate
+3:43:08,Drift 2,Coal,Loader,Handling Materials,23,Day,Rain,Sandstone,Partial,9,Minor
+6:06:43,Tunnel 1,Coal,Drill,Transportation,28,Afternoon,N/A,Sandstone,No,2,Moderate
+22:16:38,Tunnel 1,Coal,Conveyor,Explosion,15,Afternoon,N/A,Limestone,Partial,0,Fatal
+16:13:59,Drift 2,Coal,Haul Truck,Gas Leak,4,Night,Rain,Shale,Yes,0,Severe
+7:33:07,Surface Area,Coal,None,Explosion,22,Night,N/A,N/A,No,2,Minor
+5:59:59,Drift 2,Non-Metal,Loader,Equipment Failure,1,Afternoon,Rain,Granite,No,1,Moderate
+0:54:21,Surface Area,Non-Metal,Drill,Transportation,15,Day,Clear,Shale,No,0,Moderate
+22:46:43,Tunnel 1,Coal,Drill,Fire,29,Night,Snow,Limestone,No,1,Minor
+22:40:50,Shaft A,Coal,Loader,Fall of Ground,23,Afternoon,Rain,Limestone,No,7,Severe
+15:28:39,Stope 3,Metal,Drill,Handling Materials,10,Day,N/A,Limestone,No,7,Minor
+15:53:16,Surface Area,Coal,Haul Truck,Gas Leak,13,Night,Snow,N/A,No,6,Fatal
+18:43:19,Tunnel 1,Coal,Conveyor,Explosion,3,Afternoon,Rain,N/A,Yes,2,Fatal
+6:15:19,Surface Area,Coal,Loader,Handling Materials,0,Day,N/A,Granite,Partial,3,Moderate
+11:36:22,Surface Area,Metal,Drill,Gas Leak,21,Afternoon,N/A,Shale,Yes,2,Fatal
+4:38:56,Shaft A,Non-Metal,Drill,Handling Materials,14,Night,Rain,N/A,No,3,Moderate
+22:53:41,Drift 2,Metal,None,Equipment Failure,23,Night,N/A,Sandstone,No,3,Severe
+18:22:16,Stope 3,Metal,Drill,Handling Materials,25,Afternoon,Snow,Sandstone,No,9,Moderate
+20:32:52,Drift 2,Metal,None,Fall of Ground,22,Day,Fog,N/A,No,7,Moderate
+5:17:55,Tunnel 1,Coal,Loader,Fire,3,Afternoon,Snow,N/A,No,7,Minor
+13:43:21,Tunnel 1,Coal,Conveyor,Explosion,15,Afternoon,Snow,Granite,Yes,7,Fatal
+13:19:11,Drift 2,Metal,Drill,Fire,20,Day,Clear,Limestone,Partial,3,Moderate
+13:46:01,Tunnel 1,Metal,None,Handling Materials,7,Afternoon,Snow,N/A,No,10,Moderate
+17:00:30,Surface Area,Coal,Conveyor,Explosion,28,Night,Fog,N/A,Partial,1,Fatal
+22:07:12,Tunnel 1,Metal,Conveyor,Fire,2,Day,N/A,Limestone,No,3,Moderate
+6:56:41,Surface Area,Non-Metal,Conveyor,Equipment Failure,26,Day,N/A,Sandstone,No,9,Moderate
+21:43:03,Tunnel 1,Coal,Drill,Equipment Failure,20,Day,Rain,Limestone,No,0,Severe
+15:54:00,Stope 3,Metal,None,Gas Leak,13,Night,Fog,Sandstone,No,0,Minor
+20:47:50,Shaft A,Non-Metal,None,Fire,19,Day,Snow,Granite,Yes,9,Minor
+9:06:08,Drift 2,Coal,None,Handling Materials,8,Afternoon,Clear,Granite,Yes,3,Minor
+16:57:58,Shaft A,Non-Metal,None,Explosion,16,Day,Fog,Sandstone,No,6,Moderate
+15:25:01,Shaft A,Non-Metal,Loader,Fall of Ground,2,Day,N/A,Shale,Partial,4,Moderate
+16:02:26,Drift 2,Non-Metal,None,Fire,28,Afternoon,Clear,Shale,Partial,5,Moderate
+8:06:44,Stope 3,Non-Metal,Loader,Fire,18,Afternoon,Fog,Shale,Partial,3,Moderate
+11:02:27,Tunnel 1,Coal,None,Fire,0,Night,N/A,Granite,Yes,1,Minor
+22:00:12,Surface Area,Non-Metal,Haul Truck,Transportation,25,Afternoon,Fog,Granite,Yes,9,Minor
+10:47:58,Tunnel 1,Non-Metal,Haul Truck,Fire,13,Afternoon,Rain,Sandstone,Yes,0,Moderate
+18:36:20,Tunnel 1,Coal,Haul Truck,Gas Leak,18,Afternoon,Clear,Granite,Yes,6,Severe
+3:47:04,Stope 3,Coal,None,Fall of Ground,20,Afternoon,Fog,Granite,No,4,Moderate
+23:00:17,Shaft A,Metal,Conveyor,Gas Leak,17,Afternoon,N/A,Granite,Yes,4,Fatal
+2:40:27,Stope 3,Coal,Conveyor,Explosion,6,Afternoon,Rain,Sandstone,Yes,0,Severe
+0:46:58,Stope 3,Coal,Conveyor,Transportation,16,Afternoon,N/A,Sandstone,Yes,10,Moderate
+2:46:32,Shaft A,Coal,Conveyor,Fall of Ground,26,Night,Fog,Shale,Yes,2,Minor
+21:44:09,Tunnel 1,Non-Metal,Conveyor,Equipment Failure,15,Night,Snow,N/A,Yes,5,Minor
+5:35:40,Drift 2,Non-Metal,Drill,Equipment Failure,29,Afternoon,Rain,N/A,Yes,7,Moderate
+9:48:18,Surface Area,Coal,Loader,Equipment Failure,19,Afternoon,N/A,N/A,Yes,7,Minor
+4:52:16,Surface Area,Metal,Conveyor,Fall of Ground,5,Day,Fog,Granite,No,0,Moderate
+2:07:49,Stope 3,Metal,Loader,Explosion,27,Night,Snow,Granite,Yes,3,Fatal
+23:27:59,Shaft A,Coal,Drill,Explosion,27,Night,N/A,Limestone,Yes,7,Fatal
+23:32:56,Surface Area,Metal,Loader,Fall of Ground,16,Afternoon,N/A,Sandstone,Yes,3,Minor
+13:42:11,Shaft A,Metal,Loader,Equipment Failure,23,Afternoon,Rain,Granite,No,7,Severe
+1:44:20,Surface Area,Non-Metal,Conveyor,Gas Leak,25,Afternoon,Fog,Limestone,No,2,Severe
+11:51:09,Shaft A,Metal,None,Gas Leak,22,Day,Clear,N/A,Yes,4,Minor
+19:12:35,Drift 2,Metal,Conveyor,Fire,29,Afternoon,Rain,Granite,Partial,9,Minor
+7:23:32,Surface Area,Coal,Conveyor,Fall of Ground,13,Afternoon,Rain,Granite,No,1,Minor
+13:48:30,Stope 3,Coal,Conveyor,Fall of Ground,28,Day,Fog,Granite,Yes,10,Moderate
+0:44:47,Shaft A,Non-Metal,Haul Truck,Fire,1,Afternoon,Rain,Limestone,Yes,4,Moderate
+23:26:16,Drift 2,Metal,Haul Truck,Handling Materials,26,Day,Fog,Sandstone,Yes,10,Minor
+14:21:59,Drift 2,Coal,Loader,Fall of Ground,18,Afternoon,Rain,Granite,No,6,Severe
+1:41:06,Shaft A,Coal,Conveyor,Transportation,19,Day,Fog,Sandstone,No,10,Moderate
+13:19:29,Surface Area,Coal,Conveyor,Fire,28,Day,Clear,Shale,Partial,4,Moderate
+1:05:11,Stope 3,Coal,Drill,Gas Leak,28,Day,Fog,Sandstone,Partial,6,Severe
+15:22:03,Drift 2,Coal,None,Gas Leak,5,Afternoon,N/A,Sandstone,No,5,Minor
+2:43:06,Stope 3,Non-Metal,Loader,Fire,9,Day,Clear,Limestone,No,1,Minor
+18:27:16,Stope 3,Non-Metal,Haul Truck,Equipment Failure,12,Night,Fog,N/A,No,8,Severe
+12:58:51,Surface Area,Non-Metal,Loader,Explosion,17,Night,N/A,Shale,Partial,0,Fatal
+6:40:48,Shaft A,Metal,Loader,Transportation,14,Day,Snow,Sandstone,Partial,9,Minor
+17:17:08,Shaft A,Non-Metal,Haul Truck,Handling Materials,10,Day,N/A,Shale,No,1,Moderate
+14:09:46,Drift 2,Non-Metal,Drill,Fire,26,Afternoon,N/A,Granite,Partial,0,Moderate
+0:32:18,Surface Area,Coal,Haul Truck,Fall of Ground,21,Day,Rain,Shale,Partial,9,Moderate
+23:12:35,Stope 3,Non-Metal,Conveyor,Gas Leak,29,Night,Clear,N/A,Yes,4,Fatal
+17:26:25,Tunnel 1,Non-Metal,Drill,Fire,9,Night,Snow,Limestone,Yes,5,Minor
+16:35:52,Stope 3,Coal,Drill,Fall of Ground,18,Night,Snow,Shale,Partial,4,Moderate
+17:11:22,Drift 2,Non-Metal,Loader,Equipment Failure,19,Day,Clear,Shale,No,6,Moderate
+11:24:16,Tunnel 1,Coal,Drill,Fire,13,Day,Snow,N/A,No,4,Minor
+21:09:30,Drift 2,Metal,Loader,Fall of Ground,8,Night,Rain,N/A,Yes,7,Severe
+11:55:02,Shaft A,Metal,None,Transportation,5,Afternoon,Fog,Sandstone,Yes,9,Moderate
+4:48:46,Tunnel 1,Metal,Conveyor,Handling Materials,4,Day,Rain,Granite,Partial,4,Moderate
+1:15:16,Shaft A,Non-Metal,Conveyor,Explosion,18,Afternoon,Clear,Shale,No,10,Severe
+5:48:55,Surface Area,Metal,None,Transportation,18,Afternoon,Snow,Shale,Partial,0,Minor
+9:20:43,Drift 2,Coal,Haul Truck,Fire,16,Afternoon,Snow,Sandstone,Yes,0,Moderate
+6:36:35,Stope 3,Non-Metal,None,Fall of Ground,7,Afternoon,Fog,Granite,Yes,5,Moderate
+5:48:34,Surface Area,Non-Metal,Conveyor,Fire,16,Day,Rain,N/A,Partial,4,Minor
+12:11:46,Drift 2,Coal,Loader,Equipment Failure,24,Night,Snow,Shale,Partial,2,Minor
+6:21:19,Shaft A,Non-Metal,Loader,Equipment Failure,1,Afternoon,N/A,Shale,No,5,Severe
+23:34:10,Drift 2,Coal,Conveyor,Gas Leak,8,Day,Fog,N/A,Yes,8,Fatal
+0:12:57,Surface Area,Coal,Conveyor,Handling Materials,28,Afternoon,N/A,Sandstone,Partial,4,Moderate
+21:14:22,Surface Area,Metal,None,Equipment Failure,27,Day,Rain,Granite,No,7,Severe
+5:52:37,Shaft A,Metal,Loader,Handling Materials,12,Night,Rain,N/A,No,3,Minor
+18:55:36,Surface Area,Non-Metal,Haul Truck,Gas Leak,28,Afternoon,Fog,N/A,Yes,5,Fatal
+15:29:51,Shaft A,Non-Metal,Haul Truck,Gas Leak,8,Day,N/A,N/A,No,1,Severe
+12:11:03,Stope 3,Non-Metal,Drill,Explosion,12,Day,N/A,Limestone,Yes,3,Severe
+20:27:12,Drift 2,Metal,Conveyor,Fire,0,Night,Rain,Granite,Yes,8,Minor
+3:17:37,Drift 2,Non-Metal,Haul Truck,Transportation,7,Day,Rain,Sandstone,Yes,6,Minor
+12:36:45,Stope 3,Metal,Conveyor,Transportation,16,Afternoon,Snow,Limestone,No,1,Minor
+6:49:17,Drift 2,Coal,Conveyor,Fall of Ground,6,Night,Clear,Limestone,Yes,8,Moderate
+15:55:42,Tunnel 1,Non-Metal,Haul Truck,Gas Leak,14,Afternoon,Fog,Sandstone,Partial,8,Severe
+20:45:09,Surface Area,Coal,Conveyor,Fall of Ground,20,Night,Snow,Limestone,No,7,Moderate
+11:45:51,Stope 3,Metal,Haul Truck,Gas Leak,12,Night,Snow,N/A,No,8,Severe
+17:17:19,Shaft A,Non-Metal,Haul Truck,Fall of Ground,5,Night,Clear,N/A,Yes,4,Minor
+2:44:21,Drift 2,Coal,Haul Truck,Fall of Ground,7,Night,Rain,N/A,Partial,8,Moderate
+22:37:15,Surface Area,Metal,Loader,Handling Materials,26,Night,Fog,Limestone,Partial,4,Minor
+15:43:00,Tunnel 1,Coal,Drill,Handling Materials,14,Afternoon,Fog,N/A,Partial,1,Minor
+17:38:43,Shaft A,Coal,None,Transportation,5,Day,N/A,Granite,No,8,Minor
+6:44:42,Tunnel 1,Metal,Haul Truck,Equipment Failure,22,Day,Clear,Granite,Partial,2,Minor
+18:42:38,Stope 3,Metal,Conveyor,Handling Materials,23,Day,N/A,Granite,No,6,Moderate
+8:18:52,Drift 2,Non-Metal,Loader,Transportation,17,Day,Clear,Limestone,Partial,7,Minor
+12:35:36,Stope 3,Metal,Haul Truck,Handling Materials,1,Night,Clear,Shale,No,10,Minor
+6:56:57,Surface Area,Non-Metal,Haul Truck,Gas Leak,11,Night,Clear,N/A,No,8,Fatal
+22:28:31,Stope 3,Coal,Haul Truck,Fire,16,Afternoon,N/A,Limestone,Yes,4,Moderate
+19:33:15,Stope 3,Non-Metal,None,Fall of Ground,7,Day,N/A,N/A,No,6,Severe
+15:51:21,Tunnel 1,Coal,Haul Truck,Transportation,21,Day,N/A,Limestone,Yes,3,Minor
+18:55:17,Tunnel 1,Metal,Loader,Fire,20,Afternoon,Fog,Granite,Yes,1,Minor
+7:47:46,Tunnel 1,Non-Metal,None,Equipment Failure,16,Day,Fog,N/A,No,10,Moderate
+2:48:21,Drift 2,Coal,None,Equipment Failure,15,Afternoon,N/A,Sandstone,Yes,9,Moderate
+9:09:05,Tunnel 1,Non-Metal,Haul Truck,Handling Materials,25,Night,Clear,Granite,No,6,Moderate
+8:51:43,Tunnel 1,Non-Metal,Conveyor,Gas Leak,8,Afternoon,Rain,N/A,Yes,3,Severe
+11:20:25,Stope 3,Metal,Drill,Fall of Ground,30,Afternoon,Fog,Granite,Partial,0,Minor
+11:43:55,Drift 2,Coal,Conveyor,Gas Leak,21,Night,N/A,N/A,Partial,9,Severe
+11:56:19,Shaft A,Metal,Haul Truck,Fall of Ground,10,Night,Rain,Shale,Yes,2,Moderate
+11:04:03,Stope 3,Metal,Conveyor,Transportation,24,Night,Fog,Shale,Partial,3,Moderate
+12:43:56,Tunnel 1,Non-Metal,None,Fire,0,Night,Fog,Shale,Yes,0,Moderate
+13:51:43,Surface Area,Coal,Loader,Gas Leak,18,Afternoon,N/A,Sandstone,Partial,8,Fatal
+15:05:28,Shaft A,Non-Metal,Haul Truck,Fall of Ground,13,Night,N/A,Shale,Partial,0,Moderate
+4:42:22,Tunnel 1,Non-Metal,Drill,Equipment Failure,10,Day,Fog,Shale,No,5,Moderate
+0:33:09,Shaft A,Non-Metal,Loader,Handling Materials,19,Afternoon,Snow,N/A,No,7,Moderate
+3:25:48,Tunnel 1,Coal,Loader,Handling Materials,8,Day,Clear,Granite,No,7,Moderate
+22:23:35,Drift 2,Coal,None,Fall of Ground,5,Afternoon,Clear,Granite,Yes,1,Minor
+22:34:38,Drift 2,Non-Metal,Loader,Fire,12,Afternoon,Clear,N/A,Partial,5,Moderate
+18:31:23,Tunnel 1,Metal,Loader,Gas Leak,9,Afternoon,Rain,Limestone,No,0,Fatal
+22:41:53,Tunnel 1,Non-Metal,Loader,Explosion,24,Afternoon,Snow,Granite,Partial,7,Severe
+4:21:12,Shaft A,Coal,None,Transportation,28,Afternoon,Rain,Shale,No,7,Moderate
+14:53:51,Drift 2,Coal,Conveyor,Fire,7,Day,Snow,Granite,No,6,Moderate
+23:53:49,Surface Area,Coal,None,Transportation,16,Day,Snow,Sandstone,No,8,Minor
+13:15:33,Drift 2,Metal,Drill,Equipment Failure,13,Day,Clear,Sandstone,No,4,Severe
+18:22:11,Stope 3,Coal,None,Gas Leak,21,Day,Rain,Granite,No,0,Minor
+12:56:49,Shaft A,Coal,None,Fall of Ground,29,Day,Snow,Sandstone,Partial,2,Minor
+11:28:18,Surface Area,Non-Metal,Haul Truck,Gas Leak,28,Day,Snow,Limestone,Partial,5,Severe
+11:59:44,Shaft A,Metal,None,Fall of Ground,29,Afternoon,N/A,Granite,Yes,1,Minor
+6:25:55,Shaft A,Non-Metal,None,Explosion,6,Night,N/A,N/A,Yes,2,Minor
+15:59:35,Shaft A,Metal,None,Handling Materials,27,Day,Rain,Sandstone,Yes,5,Moderate
+18:56:46,Drift 2,Metal,Conveyor,Fall of Ground,29,Night,N/A,Limestone,Partial,2,Moderate
+8:25:27,Tunnel 1,Coal,Drill,Explosion,24,Afternoon,Snow,Limestone,Partial,8,Severe
+10:59:46,Tunnel 1,Metal,Haul Truck,Fall of Ground,23,Night,Rain,Limestone,No,6,Moderate
+16:31:03,Tunnel 1,Non-Metal,None,Gas Leak,21,Afternoon,Fog,Limestone,No,9,Minor
+20:23:21,Stope 3,Metal,None,Equipment Failure,28,Afternoon,Snow,Limestone,No,2,Moderate
+8:46:06,Surface Area,Coal,Conveyor,Transportation,24,Night,Snow,Limestone,Yes,5,Minor
+6:16:30,Shaft A,Metal,Loader,Equipment Failure,0,Afternoon,Rain,Shale,Partial,3,Moderate
+2:26:04,Tunnel 1,Non-Metal,Conveyor,Handling Materials,27,Afternoon,Snow,Granite,Yes,2,Minor
+23:53:08,Stope 3,Metal,Haul Truck,Gas Leak,27,Night,N/A,Granite,Partial,9,Severe
+22:38:17,Stope 3,Metal,Conveyor,Explosion,7,Night,Rain,N/A,No,0,Severe
+14:29:13,Drift 2,Non-Metal,Conveyor,Handling Materials,16,Afternoon,N/A,Shale,Yes,8,Minor
+18:59:08,Tunnel 1,Non-Metal,Loader,Handling Materials,12,Day,Rain,Sandstone,Yes,6,Minor
+5:21:16,Stope 3,Non-Metal,None,Fall of Ground,30,Night,Snow,N/A,No,2,Moderate
+5:18:19,Drift 2,Coal,None,Gas Leak,30,Night,Fog,Limestone,Yes,9,Minor
+6:43:02,Drift 2,Metal,None,Transportation,10,Day,N/A,Limestone,Yes,1,Moderate
+21:44:23,Shaft A,Coal,Drill,Handling Materials,15,Afternoon,Clear,N/A,Partial,2,Minor
+13:22:00,Tunnel 1,Metal,Haul Truck,Transportation,30,Day,Clear,Sandstone,Partial,2,Moderate
+15:39:36,Stope 3,Coal,None,Handling Materials,15,Afternoon,Snow,N/A,Yes,4,Moderate
+0:58:23,Stope 3,Metal,None,Equipment Failure,4,Night,Rain,Sandstone,No,10,Severe
+18:35:08,Shaft A,Non-Metal,Haul Truck,Equipment Failure,17,Night,Rain,Shale,No,6,Severe
+17:02:56,Drift 2,Metal,Loader,Gas Leak,9,Day,Rain,Limestone,No,9,Severe
+22:08:07,Shaft A,Metal,Drill,Explosion,21,Day,Rain,Limestone,Yes,3,Severe
+9:51:24,Shaft A,Metal,None,Fall of Ground,2,Day,Snow,Shale,Partial,6,Moderate
+23:11:52,Stope 3,Non-Metal,Loader,Handling Materials,7,Day,N/A,Limestone,Partial,5,Minor
+5:43:28,Shaft A,Non-Metal,Loader,Equipment Failure,12,Afternoon,N/A,N/A,No,3,Moderate
+10:28:56,Stope 3,Coal,Loader,Explosion,3,Night,N/A,Sandstone,Yes,5,Fatal
+12:46:47,Drift 2,Metal,Haul Truck,Handling Materials,27,Day,Snow,Granite,No,6,Moderate
+15:46:00,Surface Area,Non-Metal,Drill,Transportation,12,Afternoon,Clear,N/A,No,4,Moderate
+5:54:58,Drift 2,Non-Metal,Conveyor,Fire,24,Afternoon,Snow,Granite,Yes,6,Moderate
+1:04:28,Drift 2,Metal,Drill,Fall of Ground,10,Afternoon,Fog,N/A,Partial,1,Moderate
+14:08:35,Surface Area,Coal,Haul Truck,Handling Materials,12,Day,Fog,Sandstone,Partial,4,Moderate
+21:36:57,Drift 2,Non-Metal,None,Handling Materials,15,Day,Rain,Limestone,Partial,7,Moderate
+7:07:45,Tunnel 1,Metal,Drill,Fire,5,Afternoon,Snow,Granite,No,10,Minor
+1:07:51,Tunnel 1,Non-Metal,Loader,Gas Leak,6,Afternoon,Rain,Shale,No,5,Fatal
+8:13:29,Stope 3,Coal,None,Explosion,17,Night,Clear,Limestone,Yes,9,Minor
+2:18:45,Surface Area,Coal,None,Fall of Ground,28,Night,Rain,Sandstone,No,6,Moderate
+9:04:18,Tunnel 1,Coal,None,Fall of Ground,4,Night,Clear,N/A,No,3,Moderate
+4:25:46,Tunnel 1,Non-Metal,Haul Truck,Fall of Ground,15,Afternoon,N/A,Granite,No,5,Minor
+9:07:46,Drift 2,Non-Metal,Drill,Equipment Failure,29,Day,Rain,Shale,Partial,9,Moderate
+11:14:02,Surface Area,Metal,Haul Truck,Transportation,25,Afternoon,N/A,Sandstone,Yes,5,Minor
+1:12:41,Tunnel 1,Coal,Drill,Gas Leak,9,Night,Snow,Limestone,No,2,Fatal
+4:46:55,Surface Area,Non-Metal,Conveyor,Fire,25,Day,Fog,Shale,Yes,0,Minor
+23:51:58,Surface Area,Coal,Loader,Explosion,23,Afternoon,Rain,Limestone,Yes,4,Fatal
+15:52:14,Shaft A,Metal,None,Transportation,26,Day,Fog,Sandstone,No,4,Moderate
+9:06:10,Surface Area,Non-Metal,Drill,Gas Leak,29,Night,N/A,Limestone,Yes,9,Severe
+11:51:30,Surface Area,Non-Metal,Loader,Handling Materials,13,Day,Clear,N/A,No,3,Minor
+19:23:02,Shaft A,Coal,Haul Truck,Transportation,3,Night,Clear,Granite,No,8,Moderate
+0:11:23,Drift 2,Metal,Haul Truck,Transportation,15,Afternoon,Snow,Shale,No,2,Minor
+2:32:20,Tunnel 1,Coal,Drill,Handling Materials,11,Night,Rain,Limestone,Yes,3,Minor
+16:53:34,Surface Area,Non-Metal,Drill,Fire,14,Day,Snow,N/A,Partial,7,Moderate
+13:54:13,Stope 3,Metal,Haul Truck,Gas Leak,27,Afternoon,Snow,Limestone,Yes,2,Severe
+18:10:22,Surface Area,Coal,None,Explosion,5,Day,Snow,Limestone,Partial,10,Minor
+19:50:30,Surface Area,Non-Metal,Haul Truck,Equipment Failure,28,Afternoon,Clear,Granite,Yes,1,Minor
+12:20:59,Drift 2,Metal,Conveyor,Fall of Ground,20,Day,N/A,Shale,Yes,9,Severe
+1:13:16,Stope 3,Metal,Haul Truck,Handling Materials,1,Afternoon,Fog,Limestone,Yes,1,Moderate
+17:45:50,Tunnel 1,Coal,Conveyor,Fire,10,Afternoon,Clear,N/A,Partial,10,Moderate
+1:03:10,Drift 2,Metal,None,Explosion,2,Afternoon,Snow,Granite,Partial,6,Moderate
+4:33:49,Drift 2,Metal,Conveyor,Explosion,21,Day,Snow,Shale,Yes,8,Severe
+6:42:08,Stope 3,Non-Metal,None,Explosion,21,Afternoon,N/A,N/A,Yes,10,Moderate
+21:38:41,Surface Area,Metal,Haul Truck,Gas Leak,25,Afternoon,Clear,Limestone,Partial,4,Severe
+14:59:21,Stope 3,Metal,Loader,Transportation,6,Night,Clear,Limestone,Partial,1,Moderate
+23:46:15,Shaft A,Metal,Conveyor,Gas Leak,27,Day,Rain,Limestone,Partial,1,Fatal
+7:26:19,Tunnel 1,Metal,None,Fire,5,Afternoon,Snow,Limestone,Partial,10,Minor
+20:40:20,Shaft A,Coal,Loader,Explosion,25,Day,N/A,Shale,Yes,2,Severe
+1:34:56,Stope 3,Metal,Haul Truck,Transportation,6,Afternoon,Snow,N/A,Partial,9,Minor
+13:20:30,Surface Area,Non-Metal,Drill,Explosion,0,Afternoon,Clear,Sandstone,No,0,Fatal
+11:39:12,Stope 3,Coal,Drill,Fall of Ground,21,Day,Clear,Shale,Partial,3,Minor
+17:30:15,Stope 3,Non-Metal,Drill,Gas Leak,17,Night,Snow,Limestone,Partial,2,Severe
+22:35:58,Tunnel 1,Non-Metal,Drill,Explosion,14,Night,Clear,Shale,Yes,0,Severe
+13:24:27,Tunnel 1,Coal,None,Explosion,30,Night,Snow,Limestone,Yes,4,Moderate
+15:07:04,Drift 2,Metal,Loader,Handling Materials,23,Afternoon,Fog,Sandstone,Partial,10,Moderate
+7:29:28,Shaft A,Metal,None,Transportation,11,Day,N/A,Limestone,Partial,5,Minor
+19:00:34,Drift 2,Coal,Haul Truck,Fire,30,Afternoon,Fog,N/A,Yes,6,Moderate
+3:05:55,Shaft A,Metal,Haul Truck,Handling Materials,23,Afternoon,Fog,Sandstone,Partial,9,Moderate
+21:08:16,Tunnel 1,Coal,Haul Truck,Gas Leak,3,Night,Rain,Granite,Yes,4,Fatal
+10:38:55,Shaft A,Non-Metal,None,Fall of Ground,2,Afternoon,Snow,Granite,Partial,5,Moderate
+1:18:26,Surface Area,Coal,Haul Truck,Equipment Failure,20,Afternoon,Fog,N/A,No,8,Moderate
+13:21:33,Tunnel 1,Coal,Loader,Transportation,15,Afternoon,N/A,N/A,Partial,9,Minor
+14:39:51,Shaft A,Coal,Drill,Equipment Failure,7,Night,Fog,Granite,Yes,7,Minor
+13:44:24,Tunnel 1,Coal,None,Equipment Failure,21,Day,Snow,Sandstone,Yes,0,Minor
+7:21:51,Surface Area,Coal,None,Fall of Ground,12,Night,N/A,Limestone,No,0,Minor
+9:43:38,Stope 3,Coal,Drill,Gas Leak,29,Day,N/A,Sandstone,Yes,5,Fatal
+7:09:36,Drift 2,Non-Metal,Haul Truck,Fire,17,Day,Rain,Sandstone,No,1,Minor
+21:42:10,Surface Area,Non-Metal,Loader,Fall of Ground,4,Day,Fog,Limestone,Partial,3,Minor
+8:15:57,Shaft A,Coal,Drill,Handling Materials,2,Afternoon,Clear,Granite,Partial,1,Minor
+2:00:15,Drift 2,Coal,Conveyor,Gas Leak,30,Day,N/A,Sandstone,Yes,0,Severe
+19:31:21,Drift 2,Coal,Drill,Explosion,24,Afternoon,Clear,Sandstone,Yes,7,Fatal
+22:43:56,Shaft A,Non-Metal,Drill,Handling Materials,8,Afternoon,N/A,Shale,No,4,Moderate
+21:57:17,Stope 3,Non-Metal,Loader,Explosion,25,Night,N/A,Limestone,Yes,4,Severe
+10:10:48,Stope 3,Coal,Loader,Gas Leak,16,Day,Snow,Granite,No,6,Fatal
+0:38:48,Drift 2,Metal,None,Equipment Failure,21,Night,Rain,Shale,No,7,Moderate
+13:06:20,Stope 3,Non-Metal,None,Explosion,3,Night,Clear,Sandstone,Partial,5,Minor
+17:01:40,Stope 3,Coal,Drill,Handling Materials,20,Day,N/A,Granite,Yes,0,Minor
+14:41:16,Stope 3,Metal,Drill,Gas Leak,22,Day,Rain,N/A,No,7,Severe
+19:23:07,Shaft A,Metal,None,Equipment Failure,15,Afternoon,Clear,Limestone,No,2,Severe
+3:50:39,Stope 3,Coal,Haul Truck,Fall of Ground,13,Afternoon,N/A,Shale,No,8,Moderate
+7:13:56,Drift 2,Metal,Drill,Fire,19,Night,Rain,Shale,Partial,3,Moderate
+8:19:19,Shaft A,Non-Metal,Loader,Gas Leak,14,Day,Rain,Shale,Partial,7,Fatal
+22:57:44,Tunnel 1,Metal,Haul Truck,Equipment Failure,8,Afternoon,N/A,Sandstone,Partial,4,Moderate
+8:17:25,Stope 3,Metal,None,Equipment Failure,20,Afternoon,Fog,N/A,Partial,10,Minor
+9:55:56,Drift 2,Coal,Loader,Transportation,15,Afternoon,Rain,Granite,Yes,1,Minor
+15:43:07,Surface Area,Coal,None,Fire,21,Night,Clear,Limestone,Partial,10,Moderate
+22:33:27,Drift 2,Non-Metal,Loader,Handling Materials,3,Afternoon,N/A,Limestone,Yes,3,Minor
+4:29:04,Shaft A,Non-Metal,Drill,Transportation,17,Night,Snow,Sandstone,Partial,2,Moderate
+5:48:43,Tunnel 1,Coal,Drill,Handling Materials,9,Afternoon,Snow,Granite,Yes,1,Minor
+11:20:27,Drift 2,Metal,Conveyor,Handling Materials,22,Day,Rain,Shale,Yes,10,Moderate
+6:20:36,Stope 3,Coal,Haul Truck,Gas Leak,30,Day,Fog,Granite,No,2,Severe
+2:36:37,Tunnel 1,Metal,None,Equipment Failure,21,Day,Rain,Granite,No,7,Moderate
+19:37:32,Drift 2,Non-Metal,Haul Truck,Transportation,0,Day,Rain,Granite,Partial,5,Moderate
+21:55:19,Drift 2,Non-Metal,Conveyor,Explosion,25,Night,Clear,Limestone,Yes,5,Fatal
+3:31:58,Surface Area,Non-Metal,Drill,Fall of Ground,25,Night,Snow,Limestone,No,6,Moderate
+4:40:09,Surface Area,Metal,Loader,Gas Leak,15,Night,Fog,Sandstone,Yes,1,Severe
+6:32:50,Tunnel 1,Metal,Loader,Equipment Failure,0,Night,Fog,Limestone,No,6,Moderate
+19:19:57,Drift 2,Metal,Drill,Fall of Ground,7,Day,Fog,Granite,No,3,Moderate
+21:53:54,Shaft A,Coal,None,Equipment Failure,17,Day,Rain,Limestone,Partial,0,Moderate
+5:33:10,Surface Area,Coal,Drill,Gas Leak,23,Afternoon,N/A,Shale,Partial,1,Severe
+22:20:46,Tunnel 1,Coal,Conveyor,Equipment Failure,29,Day,Clear,Limestone,No,4,Moderate
+1:30:00,Drift 2,Metal,Loader,Handling Materials,15,Day,Snow,Granite,No,9,Minor
+8:47:22,Drift 2,Metal,Haul Truck,Handling Materials,23,Night,N/A,Limestone,No,8,Minor
+4:10:01,Surface Area,Coal,Loader,Gas Leak,15,Day,Rain,N/A,Partial,5,Fatal
+13:35:31,Stope 3,Non-Metal,Drill,Gas Leak,17,Day,N/A,Granite,No,2,Severe
+20:39:50,Stope 3,Non-Metal,None,Fall of Ground,1,Day,N/A,Limestone,No,7,Moderate
+19:52:10,Shaft A,Metal,Conveyor,Transportation,18,Night,Rain,Sandstone,No,0,Minor
+19:09:27,Tunnel 1,Coal,Drill,Handling Materials,1,Night,N/A,N/A,Yes,2,Minor
+22:20:17,Tunnel 1,Non-Metal,Drill,Handling Materials,8,Day,Fog,N/A,Yes,10,Minor
+20:48:50,Stope 3,Metal,Conveyor,Fall of Ground,12,Day,Rain,Sandstone,Partial,5,Moderate
+5:11:56,Stope 3,Coal,Haul Truck,Explosion,15,Night,Snow,N/A,Partial,3,Fatal
+14:24:31,Tunnel 1,Coal,Drill,Equipment Failure,27,Day,Snow,Shale,Yes,3,Minor
+19:41:31,Shaft A,Coal,Haul Truck,Fire,23,Afternoon,N/A,N/A,Yes,5,Moderate
+6:30:27,Stope 3,Coal,Drill,Fire,7,Night,Fog,Granite,Partial,8,Minor
+3:20:34,Drift 2,Metal,Haul Truck,Fall of Ground,21,Afternoon,N/A,Granite,Partial,7,Severe
+1:59:37,Shaft A,Non-Metal,Drill,Fall of Ground,10,Afternoon,Fog,Granite,No,1,Minor
+11:43:14,Shaft A,Non-Metal,Drill,Fire,9,Day,N/A,Shale,Partial,8,Moderate
+0:58:18,Tunnel 1,Coal,Conveyor,Handling Materials,29,Night,N/A,Limestone,Partial,5,Minor
+22:50:08,Tunnel 1,Metal,Drill,Transportation,29,Afternoon,Fog,Limestone,Partial,4,Moderate
+1:10:15,Drift 2,Metal,None,Handling Materials,30,Night,Fog,Sandstone,Yes,9,Moderate
+9:20:36,Shaft A,Coal,Haul Truck,Fire,19,Night,N/A,N/A,Yes,3,Moderate
+9:28:26,Shaft A,Metal,Drill,Explosion,15,Afternoon,Rain,Sandstone,Partial,5,Severe
+10:34:55,Stope 3,Metal,None,Gas Leak,17,Day,Fog,Shale,No,2,Minor
+1:48:56,Surface Area,Metal,None,Transportation,21,Night,Fog,Granite,Partial,9,Moderate
+15:01:10,Tunnel 1,Metal,Drill,Gas Leak,10,Afternoon,Clear,Limestone,Partial,8,Severe
+10:47:41,Drift 2,Non-Metal,Loader,Transportation,25,Afternoon,Clear,Limestone,Partial,2,Minor
+9:11:50,Tunnel 1,Metal,Haul Truck,Transportation,19,Day,Clear,Shale,No,2,Minor
+7:35:24,Drift 2,Non-Metal,Haul Truck,Fire,6,Night,Snow,Limestone,No,4,Minor
+9:18:10,Surface Area,Non-Metal,Haul Truck,Transportation,14,Day,Clear,Limestone,No,9,Minor
+4:25:15,Tunnel 1,Non-Metal,Loader,Fire,24,Afternoon,Fog,Limestone,Partial,8,Minor
+12:06:33,Drift 2,Coal,Conveyor,Equipment Failure,19,Afternoon,Clear,N/A,Yes,5,Minor
+10:46:26,Stope 3,Non-Metal,Haul Truck,Fall of Ground,11,Afternoon,Rain,Shale,Yes,1,Moderate
+22:34:09,Drift 2,Coal,Haul Truck,Equipment Failure,12,Afternoon,Snow,N/A,Yes,0,Moderate
+3:17:40,Shaft A,Metal,Conveyor,Transportation,18,Night,Fog,Granite,Yes,9,Minor
+13:33:56,Stope 3,Metal,None,Fire,23,Day,Clear,Shale,Yes,2,Moderate
+19:57:51,Tunnel 1,Coal,Conveyor,Fall of Ground,29,Afternoon,Snow,Limestone,No,1,Moderate
+20:44:48,Stope 3,Non-Metal,None,Transportation,15,Day,Clear,N/A,Partial,10,Moderate
+15:03:28,Drift 2,Metal,Conveyor,Equipment Failure,4,Day,Snow,Granite,No,7,Severe
+3:27:14,Drift 2,Non-Metal,Drill,Equipment Failure,9,Day,N/A,Limestone,Partial,8,Moderate
+5:37:04,Tunnel 1,Metal,None,Explosion,6,Afternoon,Rain,N/A,No,5,Moderate
+21:39:10,Drift 2,Coal,Conveyor,Fire,27,Day,Rain,Limestone,Yes,7,Moderate
+14:05:54,Drift 2,Metal,Haul Truck,Fall of Ground,13,Afternoon,Fog,N/A,No,1,Minor
+23:07:20,Tunnel 1,Coal,Conveyor,Explosion,10,Afternoon,Clear,Limestone,No,1,Severe
+8:07:10,Surface Area,Non-Metal,Drill,Fall of Ground,12,Night,Snow,Sandstone,Partial,7,Severe
+21:20:45,Tunnel 1,Coal,Conveyor,Equipment Failure,30,Night,Fog,Shale,No,5,Severe
+20:46:23,Drift 2,Coal,Drill,Fire,1,Day,Clear,Shale,Yes,2,Minor
+8:11:49,Tunnel 1,Coal,None,Gas Leak,7,Day,Fog,Limestone,Yes,9,Moderate
+21:25:15,Drift 2,Coal,Conveyor,Transportation,25,Night,Snow,N/A,Partial,0,Moderate
+1:15:23,Surface Area,Non-Metal,Conveyor,Fire,3,Day,N/A,Shale,Yes,0,Moderate
+15:31:30,Surface Area,Coal,Conveyor,Equipment Failure,9,Night,Clear,Granite,No,5,Moderate
+17:44:37,Stope 3,Non-Metal,Drill,Equipment Failure,6,Afternoon,Rain,Shale,Partial,9,Moderate
+11:41:13,Tunnel 1,Coal,None,Fall of Ground,28,Night,Fog,Sandstone,No,7,Moderate
+8:58:56,Drift 2,Non-Metal,Haul Truck,Fire,12,Day,Fog,Granite,Partial,1,Moderate
+4:07:35,Stope 3,Coal,Loader,Gas Leak,10,Day,N/A,Limestone,Yes,3,Fatal
+12:01:37,Stope 3,Coal,Haul Truck,Gas Leak,17,Afternoon,N/A,Limestone,Yes,7,Severe
+21:10:45,Surface Area,Non-Metal,Loader,Handling Materials,30,Afternoon,Fog,Shale,Partial,2,Moderate
+9:29:43,Drift 2,Non-Metal,Drill,Transportation,0,Day,N/A,Granite,No,4,Moderate
+8:39:08,Stope 3,Coal,Loader,Fire,1,Day,N/A,N/A,No,8,Minor
+5:55:53,Shaft A,Coal,Drill,Fall of Ground,20,Afternoon,Snow,Limestone,Partial,7,Moderate
+16:32:18,Stope 3,Coal,None,Equipment Failure,5,Afternoon,Snow,Shale,No,4,Severe
+8:29:20,Drift 2,Coal,Conveyor,Handling Materials,0,Day,Snow,Granite,Partial,9,Minor
+9:45:21,Drift 2,Non-Metal,Haul Truck,Explosion,3,Night,Fog,Limestone,No,1,Severe
+11:06:11,Drift 2,Metal,None,Transportation,4,Day,N/A,Sandstone,Yes,8,Minor
+0:14:39,Tunnel 1,Metal,Loader,Fall of Ground,2,Day,Snow,Granite,No,1,Minor
+4:27:20,Surface Area,Coal,Drill,Gas Leak,18,Night,Clear,N/A,Yes,10,Severe
+21:21:00,Stope 3,Metal,Haul Truck,Handling Materials,4,Day,Fog,Granite,Yes,2,Moderate
+14:34:36,Shaft A,Metal,Haul Truck,Gas Leak,9,Afternoon,Snow,N/A,Partial,4,Severe
+23:52:02,Tunnel 1,Non-Metal,None,Handling Materials,9,Afternoon,Fog,Limestone,No,3,Moderate
+1:20:43,Surface Area,Metal,Drill,Fire,12,Night,Fog,Granite,Yes,3,Moderate
+15:45:57,Stope 3,Non-Metal,Loader,Gas Leak,0,Afternoon,N/A,Granite,No,4,Severe
+1:03:08,Surface Area,Metal,Conveyor,Handling Materials,4,Afternoon,Fog,Limestone,Partial,9,Moderate
+2:31:34,Stope 3,Coal,None,Handling Materials,2,Afternoon,Clear,Granite,Yes,3,Minor
+17:13:10,Stope 3,Non-Metal,Drill,Explosion,23,Night,Fog,Sandstone,No,3,Severe
+10:40:28,Stope 3,Coal,Conveyor,Explosion,3,Day,N/A,Limestone,No,0,Severe
+11:15:24,Tunnel 1,Non-Metal,Conveyor,Gas Leak,25,Night,Clear,N/A,Partial,7,Severe
+13:19:49,Tunnel 1,Non-Metal,Haul Truck,Gas Leak,27,Afternoon,N/A,N/A,Yes,7,Severe
+14:18:14,Surface Area,Coal,Loader,Fall of Ground,13,Afternoon,Snow,Granite,Yes,10,Severe
+8:38:16,Shaft A,Coal,None,Handling Materials,5,Night,N/A,Limestone,No,4,Moderate
+20:16:03,Shaft A,Metal,Conveyor,Handling Materials,9,Afternoon,Snow,Limestone,Yes,6,Minor
+12:15:27,Drift 2,Coal,Loader,Equipment Failure,30,Day,Fog,Limestone,Partial,1,Moderate
+2:38:16,Tunnel 1,Non-Metal,Loader,Fall of Ground,21,Day,Clear,N/A,No,10,Moderate
+16:50:27,Tunnel 1,Coal,Loader,Transportation,27,Afternoon,N/A,Limestone,Partial,8,Moderate
+7:15:05,Surface Area,Coal,Loader,Explosion,20,Afternoon,Clear,Granite,No,7,Severe
+5:03:52,Tunnel 1,Non-Metal,Loader,Gas Leak,6,Afternoon,Snow,Limestone,Yes,8,Fatal
+11:36:51,Stope 3,Non-Metal,Loader,Handling Materials,7,Night,Rain,Limestone,Yes,3,Moderate
+2:24:37,Stope 3,Metal,Loader,Gas Leak,15,Night,Snow,Limestone,Yes,9,Fatal
+22:46:46,Surface Area,Non-Metal,None,Gas Leak,9,Day,Clear,Sandstone,Yes,5,Moderate
+7:32:41,Tunnel 1,Non-Metal,Conveyor,Handling Materials,17,Night,Rain,Shale,No,10,Minor
+18:52:30,Stope 3,Non-Metal,None,Explosion,19,Night,Rain,N/A,Partial,4,Moderate
+14:37:23,Drift 2,Coal,Loader,Handling Materials,0,Afternoon,Snow,Shale,Partial,9,Moderate
+21:59:05,Shaft A,Coal,Conveyor,Fire,5,Afternoon,Snow,Granite,Yes,9,Minor
+13:20:26,Surface Area,Coal,None,Gas Leak,27,Afternoon,Fog,Shale,Partial,10,Minor
+0:11:17,Surface Area,Metal,Conveyor,Explosion,4,Night,Clear,Limestone,Yes,4,Fatal
+18:20:29,Shaft A,Coal,Haul Truck,Transportation,5,Day,Clear,Sandstone,Partial,7,Minor
+4:32:55,Drift 2,Metal,Conveyor,Transportation,21,Day,Fog,Sandstone,Partial,1,Minor
+1:05:48,Drift 2,Coal,Loader,Fall of Ground,21,Night,Fog,Granite,No,1,Moderate
+11:41:48,Drift 2,Coal,None,Transportation,5,Night,Rain,Shale,No,3,Moderate
+13:17:42,Shaft A,Non-Metal,Loader,Fall of Ground,8,Afternoon,N/A,Sandstone,Yes,3,Moderate
+20:15:47,Surface Area,Metal,Loader,Fire,17,Day,Rain,Granite,No,1,Minor
+13:29:05,Surface Area,Coal,Conveyor,Transportation,12,Night,Fog,N/A,Yes,4,Minor
+10:39:19,Tunnel 1,Metal,Haul Truck,Fall of Ground,6,Day,N/A,N/A,No,5,Minor
+19:01:31,Shaft A,Non-Metal,None,Explosion,23,Day,N/A,Limestone,Partial,2,Moderate
+13:36:11,Drift 2,Non-Metal,Loader,Transportation,3,Night,Fog,N/A,Yes,4,Minor
+13:08:09,Surface Area,Coal,Loader,Fall of Ground,12,Night,Clear,N/A,Yes,10,Severe
+18:21:54,Tunnel 1,Metal,Drill,Equipment Failure,2,Day,Rain,Sandstone,No,4,Severe
+7:28:27,Shaft A,Non-Metal,Loader,Gas Leak,9,Afternoon,Rain,Limestone,No,8,Severe
+1:30:24,Stope 3,Metal,Haul Truck,Handling Materials,7,Afternoon,Snow,Sandstone,Partial,0,Minor
+19:43:49,Tunnel 1,Coal,Conveyor,Transportation,1,Afternoon,Snow,Limestone,No,4,Moderate
+4:35:47,Drift 2,Non-Metal,Haul Truck,Gas Leak,18,Night,Fog,N/A,No,0,Severe
+21:08:18,Tunnel 1,Metal,None,Gas Leak,11,Day,Fog,Shale,No,0,Minor
+21:09:09,Tunnel 1,Metal,Haul Truck,Fall of Ground,26,Night,Snow,N/A,No,4,Minor
+22:37:50,Surface Area,Metal,Haul Truck,Fall of Ground,17,Day,Clear,N/A,Partial,6,Moderate
+14:35:53,Drift 2,Non-Metal,Loader,Transportation,23,Afternoon,Fog,Limestone,Yes,1,Minor
+17:06:24,Shaft A,Non-Metal,None,Equipment Failure,9,Night,Clear,N/A,Yes,10,Moderate
+1:19:08,Shaft A,Metal,Conveyor,Fall of Ground,22,Night,Clear,N/A,Partial,2,Moderate
+21:08:30,Tunnel 1,Metal,Loader,Handling Materials,26,Night,Rain,N/A,Partial,1,Minor
+22:24:31,Tunnel 1,Coal,Drill,Transportation,0,Afternoon,Snow,Granite,Partial,10,Minor
+18:57:43,Surface Area,Coal,None,Fire,23,Night,Clear,Sandstone,Yes,1,Moderate
+1:26:46,Shaft A,Non-Metal,Drill,Gas Leak,12,Night,Rain,Sandstone,No,2,Severe
+16:55:16,Surface Area,Metal,Haul Truck,Fire,8,Night,Rain,Limestone,No,0,Moderate
+2:32:04,Drift 2,Non-Metal,Loader,Explosion,17,Night,Clear,Sandstone,Partial,4,Severe
+16:07:06,Tunnel 1,Non-Metal,None,Handling Materials,6,Day,Fog,Shale,Partial,5,Minor
+5:48:31,Tunnel 1,Non-Metal,Drill,Fall of Ground,7,Afternoon,Fog,Limestone,Partial,6,Severe
+7:20:57,Stope 3,Metal,Haul Truck,Fall of Ground,11,Night,Clear,N/A,No,8,Severe
+3:04:21,Tunnel 1,Non-Metal,Conveyor,Explosion,12,Night,Fog,Limestone,No,4,Severe
+16:28:22,Stope 3,Metal,Haul Truck,Explosion,9,Day,Fog,N/A,Partial,8,Severe
+23:18:26,Tunnel 1,Metal,Conveyor,Fall of Ground,7,Night,Fog,Limestone,Partial,2,Moderate
+16:01:43,Drift 2,Coal,Drill,Fire,5,Night,Fog,Shale,Yes,10,Minor
+8:26:53,Shaft A,Metal,Drill,Handling Materials,6,Afternoon,Fog,Shale,Yes,5,Moderate
+20:15:15,Tunnel 1,Non-Metal,None,Gas Leak,30,Day,Snow,Shale,Yes,7,Minor
+9:16:33,Shaft A,Non-Metal,Haul Truck,Fire,9,Afternoon,Snow,Limestone,Partial,7,Minor
+23:39:47,Shaft A,Non-Metal,Loader,Explosion,6,Afternoon,Clear,Granite,Yes,8,Severe
+17:24:29,Surface Area,Non-Metal,Drill,Equipment Failure,20,Afternoon,Snow,Granite,Yes,3,Moderate
+16:42:54,Stope 3,Non-Metal,Haul Truck,Transportation,25,Day,N/A,Limestone,Partial,7,Moderate
+23:40:37,Stope 3,Metal,Drill,Transportation,12,Afternoon,Fog,Shale,No,1,Minor
+11:18:01,Drift 2,Non-Metal,Haul Truck,Fire,14,Afternoon,Clear,Granite,Yes,9,Minor
+18:33:20,Shaft A,Non-Metal,Conveyor,Equipment Failure,20,Day,Fog,Shale,Yes,9,Moderate
+21:07:44,Shaft A,Coal,Haul Truck,Fall of Ground,11,Day,Rain,Shale,No,2,Moderate
+23:27:33,Stope 3,Non-Metal,Loader,Fire,26,Night,Rain,Shale,Yes,7,Minor
+5:17:41,Shaft A,Coal,Haul Truck,Equipment Failure,12,Night,Clear,N/A,No,6,Moderate
+9:09:20,Surface Area,Coal,Haul Truck,Explosion,17,Day,Snow,Granite,Yes,3,Severe
+16:00:07,Tunnel 1,Coal,None,Fall of Ground,6,Night,Snow,Limestone,Yes,8,Severe
+0:04:46,Shaft A,Metal,Conveyor,Fall of Ground,20,Day,N/A,Sandstone,Yes,3,Minor
+10:29:04,Stope 3,Non-Metal,Loader,Gas Leak,4,Afternoon,Fog,Shale,Yes,8,Severe
+1:13:10,Tunnel 1,Non-Metal,Conveyor,Gas Leak,7,Day,Fog,Limestone,No,3,Fatal
+20:28:32,Stope 3,Coal,Haul Truck,Gas Leak,8,Afternoon,Clear,N/A,Yes,8,Fatal
+0:27:43,Tunnel 1,Non-Metal,Conveyor,Transportation,11,Night,Clear,Shale,No,8,Moderate
+8:59:07,Stope 3,Metal,Haul Truck,Equipment Failure,7,Day,N/A,Sandstone,Yes,1,Moderate
+19:00:43,Stope 3,Metal,None,Explosion,0,Day,Fog,Shale,Yes,10,Moderate
+8:01:50,Tunnel 1,Coal,Drill,Transportation,0,Night,Clear,Shale,Yes,2,Moderate
+16:52:57,Shaft A,Coal,Drill,Explosion,6,Night,Snow,Limestone,Yes,4,Severe
+23:53:05,Tunnel 1,Non-Metal,Haul Truck,Gas Leak,11,Night,N/A,Granite,Yes,8,Severe
+7:57:48,Drift 2,Non-Metal,Drill,Explosion,21,Night,Clear,Granite,Partial,7,Severe
+3:53:28,Stope 3,Non-Metal,None,Fire,3,Day,Rain,Limestone,Partial,9,Moderate
+21:50:26,Tunnel 1,Non-Metal,Haul Truck,Equipment Failure,0,Afternoon,Rain,N/A,Partial,5,Moderate
+19:48:55,Surface Area,Metal,Drill,Handling Materials,9,Afternoon,N/A,Limestone,Partial,9,Minor
+3:03:43,Drift 2,Non-Metal,Haul Truck,Gas Leak,1,Day,Fog,Limestone,Partial,5,Fatal
+7:39:57,Surface Area,Metal,Loader,Transportation,4,Afternoon,Fog,Granite,Yes,9,Moderate
+0:19:42,Tunnel 1,Non-Metal,Drill,Transportation,28,Day,Fog,Granite,Partial,7,Moderate
+19:40:48,Shaft A,Metal,None,Equipment Failure,30,Day,Snow,Sandstone,Yes,6,Moderate
+22:39:53,Drift 2,Coal,Loader,Handling Materials,23,Afternoon,Fog,N/A,Partial,1,Minor
+17:50:26,Tunnel 1,Non-Metal,Drill,Equipment Failure,0,Night,N/A,Shale,No,9,Moderate
+19:18:29,Stope 3,Coal,Haul Truck,Gas Leak,22,Afternoon,Snow,Granite,Yes,0,Fatal
+21:00:53,Shaft A,Coal,Conveyor,Fall of Ground,28,Day,Rain,N/A,Partial,10,Severe
+1:08:46,Tunnel 1,Metal,Haul Truck,Transportation,24,Night,Clear,Shale,Partial,8,Minor
+4:49:42,Drift 2,Non-Metal,Loader,Handling Materials,25,Afternoon,Clear,Limestone,Partial,7,Moderate
+6:25:59,Stope 3,Coal,Haul Truck,Fire,20,Afternoon,Rain,Granite,Yes,4,Moderate
+13:18:56,Surface Area,Non-Metal,Loader,Handling Materials,12,Afternoon,Fog,N/A,Yes,1,Moderate
+13:42:54,Surface Area,Metal,Conveyor,Explosion,15,Night,Snow,Granite,No,1,Fatal
+23:41:34,Tunnel 1,Non-Metal,None,Explosion,7,Day,Fog,Shale,Partial,3,Minor
+10:31:38,Stope 3,Non-Metal,Conveyor,Fall of Ground,10,Day,Snow,Limestone,Yes,4,Moderate
+19:27:43,Tunnel 1,Coal,Conveyor,Equipment Failure,7,Afternoon,N/A,Shale,Partial,3,Minor
+16:11:29,Tunnel 1,Coal,Haul Truck,Transportation,12,Night,Fog,Shale,Yes,2,Minor
+11:32:52,Drift 2,Coal,None,Transportation,9,Day,Clear,Limestone,No,6,Minor
+14:28:35,Shaft A,Non-Metal,None,Gas Leak,12,Afternoon,Rain,Sandstone,Partial,10,Minor
+22:05:40,Stope 3,Metal,Conveyor,Fall of Ground,14,Day,N/A,Limestone,Yes,2,Minor
+21:51:45,Stope 3,Coal,None,Fire,6,Afternoon,Clear,Granite,Partial,9,Moderate
+19:44:16,Drift 2,Coal,Conveyor,Explosion,9,Night,Fog,N/A,Yes,2,Fatal
+19:02:21,Surface Area,Metal,Drill,Equipment Failure,23,Night,Snow,Limestone,Yes,3,Minor
+9:56:17,Tunnel 1,Non-Metal,Loader,Transportation,29,Night,Fog,Limestone,Partial,10,Minor
+20:28:04,Tunnel 1,Coal,Haul Truck,Handling Materials,23,Night,Clear,Limestone,Partial,6,Moderate
+13:33:42,Surface Area,Non-Metal,Loader,Fire,29,Day,Rain,Shale,Yes,8,Minor
+2:27:42,Shaft A,Metal,Loader,Gas Leak,18,Day,N/A,Shale,No,5,Fatal
+19:40:53,Drift 2,Non-Metal,Conveyor,Equipment Failure,26,Night,Fog,Granite,No,6,Moderate
+16:42:36,Stope 3,Non-Metal,None,Equipment Failure,21,Afternoon,N/A,Limestone,Yes,9,Minor
+11:24:18,Shaft A,Coal,None,Equipment Failure,7,Afternoon,Rain,Shale,No,5,Moderate
+4:12:00,Drift 2,Metal,Conveyor,Fire,8,Day,Rain,N/A,No,3,Minor
+8:05:22,Surface Area,Metal,Conveyor,Transportation,16,Night,Clear,N/A,Yes,6,Moderate
+1:00:04,Stope 3,Coal,Haul Truck,Handling Materials,6,Night,Rain,Shale,Yes,6,Moderate
+6:52:19,Tunnel 1,Metal,Loader,Gas Leak,8,Afternoon,N/A,Sandstone,No,1,Severe
+11:41:24,Tunnel 1,Coal,Drill,Fire,25,Day,Clear,Sandstone,Partial,3,Minor
+16:54:18,Tunnel 1,Coal,None,Equipment Failure,23,Day,Snow,Sandstone,Partial,3,Moderate
+21:49:18,Surface Area,Coal,Conveyor,Explosion,19,Night,Snow,Sandstone,Partial,4,Fatal
+18:47:32,Drift 2,Metal,Haul Truck,Fall of Ground,6,Day,Rain,Sandstone,Partial,2,Minor
+5:24:38,Surface Area,Coal,Conveyor,Handling Materials,6,Night,Clear,Limestone,No,1,Minor
+11:46:29,Tunnel 1,Coal,Loader,Fall of Ground,15,Afternoon,Snow,Sandstone,No,10,Severe
+10:03:52,Surface Area,Non-Metal,Conveyor,Fall of Ground,27,Afternoon,Fog,Shale,Yes,5,Moderate
+7:06:06,Shaft A,Non-Metal,Drill,Gas Leak,23,Night,N/A,N/A,Yes,5,Severe
+1:46:15,Stope 3,Metal,Haul Truck,Fall of Ground,22,Afternoon,Clear,Shale,Partial,3,Moderate
+21:17:57,Shaft A,Coal,Drill,Equipment Failure,29,Night,Clear,Shale,Partial,6,Moderate
+10:42:23,Surface Area,Non-Metal,Drill,Transportation,21,Day,N/A,N/A,Partial,3,Minor
+21:15:28,Shaft A,Non-Metal,None,Fire,10,Day,N/A,Sandstone,Partial,9,Moderate
+0:58:06,Drift 2,Non-Metal,Loader,Fire,29,Day,Rain,Granite,No,9,Minor
+10:02:09,Stope 3,Coal,None,Gas Leak,21,Night,Clear,Granite,Partial,8,Moderate
+4:31:48,Shaft A,Metal,Loader,Gas Leak,14,Day,Clear,Shale,No,3,Severe
+23:31:38,Shaft A,Coal,Conveyor,Explosion,29,Night,Rain,Granite,Partial,10,Severe
+19:59:53,Surface Area,Coal,Haul Truck,Fire,13,Night,Rain,Sandstone,No,2,Minor
+10:40:45,Drift 2,Metal,Conveyor,Transportation,23,Day,N/A,Limestone,Partial,7,Moderate
+14:00:36,Drift 2,Metal,Loader,Equipment Failure,4,Night,N/A,Shale,No,10,Severe
+21:51:41,Tunnel 1,Coal,Loader,Equipment Failure,14,Afternoon,Fog,Granite,Yes,2,Moderate
+2:11:26,Drift 2,Metal,Conveyor,Transportation,8,Day,Rain,Shale,Partial,6,Minor
+9:48:52,Shaft A,Coal,Conveyor,Fire,16,Afternoon,N/A,Limestone,Partial,6,Moderate
+4:49:57,Tunnel 1,Non-Metal,None,Handling Materials,25,Night,Snow,Granite,No,4,Moderate
+18:33:31,Stope 3,Coal,Drill,Handling Materials,1,Day,Clear,Granite,No,7,Moderate
+10:31:46,Tunnel 1,Metal,None,Fire,27,Afternoon,Rain,Limestone,No,3,Minor
+3:14:18,Drift 2,Metal,Haul Truck,Transportation,5,Night,Snow,N/A,Partial,8,Moderate
+21:51:24,Surface Area,Non-Metal,Loader,Handling Materials,12,Afternoon,Clear,Granite,Yes,1,Moderate
+19:00:21,Shaft A,Coal,Conveyor,Explosion,19,Day,Fog,Granite,Yes,8,Fatal
+13:58:56,Surface Area,Metal,Drill,Explosion,22,Day,N/A,Limestone,No,10,Fatal
+21:21:16,Surface Area,Non-Metal,Haul Truck,Equipment Failure,16,Night,Clear,Shale,Partial,2,Minor
+13:03:16,Shaft A,Coal,Loader,Explosion,10,Night,Snow,N/A,Partial,5,Fatal
+18:25:01,Surface Area,Coal,Haul Truck,Handling Materials,9,Afternoon,Snow,Granite,No,1,Moderate
+1:50:48,Stope 3,Coal,Drill,Transportation,22,Afternoon,N/A,Granite,Partial,0,Moderate
+15:20:08,Stope 3,Non-Metal,None,Explosion,1,Night,Snow,Sandstone,Partial,9,Minor
+9:05:39,Shaft A,Non-Metal,Haul Truck,Transportation,29,Night,Rain,Shale,No,9,Minor
+6:11:38,Stope 3,Metal,Conveyor,Gas Leak,28,Afternoon,Rain,Shale,No,2,Fatal
+11:46:29,Surface Area,Metal,Drill,Fire,6,Afternoon,Clear,Sandstone,No,1,Minor
+3:29:55,Tunnel 1,Non-Metal,None,Equipment Failure,17,Night,Clear,N/A,Partial,8,Minor
+3:42:07,Tunnel 1,Non-Metal,Haul Truck,Fire,17,Afternoon,Fog,N/A,Yes,4,Moderate
+5:09:29,Surface Area,Metal,None,Fall of Ground,28,Day,N/A,N/A,Yes,2,Moderate
+18:59:41,Surface Area,Metal,Drill,Fire,25,Afternoon,Fog,Shale,Partial,4,Moderate
+16:39:15,Drift 2,Coal,Loader,Fire,29,Afternoon,Clear,Granite,No,7,Moderate
+21:04:57,Surface Area,Non-Metal,Haul Truck,Fall of Ground,1,Day,Snow,Granite,No,6,Moderate
+14:36:00,Tunnel 1,Non-Metal,Drill,Gas Leak,21,Day,Fog,Shale,No,10,Severe
+4:36:10,Stope 3,Non-Metal,Loader,Handling Materials,10,Night,Snow,Sandstone,No,10,Minor
+22:37:44,Stope 3,Metal,Haul Truck,Handling Materials,1,Day,N/A,Shale,Partial,1,Minor
+7:30:58,Tunnel 1,Non-Metal,Drill,Fall of Ground,19,Night,Snow,Granite,Partial,3,Minor
+20:23:13,Stope 3,Non-Metal,None,Handling Materials,9,Night,Rain,Granite,Yes,9,Moderate
+0:21:01,Shaft A,Coal,Drill,Fall of Ground,28,Day,Clear,N/A,Partial,2,Minor
+18:50:55,Stope 3,Coal,Loader,Fall of Ground,12,Night,Fog,Shale,No,1,Minor
+10:11:18,Tunnel 1,Metal,Drill,Fire,20,Day,N/A,Sandstone,Partial,5,Moderate
+1:03:01,Drift 2,Coal,Conveyor,Transportation,2,Night,N/A,Limestone,Yes,7,Minor
+5:26:08,Tunnel 1,Non-Metal,Haul Truck,Handling Materials,7,Day,Snow,Shale,Yes,5,Moderate
+20:22:17,Surface Area,Non-Metal,Conveyor,Handling Materials,0,Night,Clear,Shale,No,5,Moderate
+11:32:06,Drift 2,Non-Metal,None,Explosion,24,Day,Fog,Sandstone,No,6,Moderate
+10:41:35,Surface Area,Metal,Conveyor,Transportation,18,Afternoon,Snow,N/A,Partial,3,Moderate
+2:11:43,Tunnel 1,Non-Metal,Loader,Explosion,17,Day,N/A,Granite,Yes,1,Fatal
+8:30:26,Surface Area,Non-Metal,Drill,Fire,5,Night,Clear,N/A,Yes,8,Minor
+12:45:15,Surface Area,Metal,Loader,Gas Leak,19,Afternoon,Snow,N/A,No,5,Fatal
+22:00:04,Shaft A,Coal,Drill,Transportation,25,Night,Clear,Granite,No,10,Moderate
+17:57:23,Tunnel 1,Non-Metal,Loader,Fire,0,Day,Clear,Sandstone,Yes,3,Moderate
+6:43:28,Drift 2,Non-Metal,Loader,Gas Leak,28,Afternoon,Clear,N/A,No,8,Fatal
+8:24:46,Tunnel 1,Non-Metal,Loader,Gas Leak,26,Night,Fog,Shale,Partial,5,Fatal
+14:44:10,Surface Area,Coal,Loader,Transportation,27,Day,N/A,N/A,No,3,Moderate
+10:36:02,Surface Area,Non-Metal,Drill,Fire,7,Night,Snow,Limestone,Yes,3,Moderate
+12:28:43,Drift 2,Coal,Drill,Fire,12,Day,Snow,Granite,Partial,3,Moderate
+18:02:29,Drift 2,Metal,Conveyor,Gas Leak,9,Night,N/A,Granite,Partial,4,Fatal
+16:30:38,Surface Area,Metal,Drill,Handling Materials,17,Day,Fog,Shale,Yes,7,Minor
+15:26:05,Shaft A,Metal,Loader,Equipment Failure,18,Day,Fog,Limestone,No,3,Moderate
+3:03:43,Shaft A,Coal,Haul Truck,Fire,27,Day,Snow,Limestone,No,9,Moderate
+8:11:24,Drift 2,Non-Metal,Conveyor,Handling Materials,13,Night,Clear,N/A,No,2,Moderate
+11:27:58,Stope 3,Coal,Loader,Fire,0,Day,Rain,Limestone,Yes,8,Minor
+6:33:11,Stope 3,Coal,Drill,Gas Leak,0,Afternoon,Clear,Limestone,Partial,10,Severe
+5:50:51,Shaft A,Coal,Drill,Fall of Ground,25,Night,Snow,Sandstone,Partial,8,Severe
+20:04:11,Shaft A,Coal,Conveyor,Handling Materials,29,Day,Rain,N/A,Yes,7,Moderate
+12:58:01,Surface Area,Metal,Drill,Gas Leak,10,Night,Clear,Limestone,No,8,Severe
+6:58:11,Stope 3,Metal,None,Explosion,16,Night,N/A,Granite,Yes,4,Moderate
+9:38:49,Tunnel 1,Non-Metal,Haul Truck,Explosion,5,Day,Clear,N/A,Yes,0,Fatal
+10:11:30,Surface Area,Non-Metal,None,Fire,30,Day,N/A,Shale,Partial,8,Moderate
+0:16:37,Stope 3,Metal,Conveyor,Handling Materials,30,Afternoon,Clear,Shale,Yes,4,Moderate
+11:42:58,Shaft A,Metal,None,Transportation,29,Afternoon,N/A,Sandstone,Partial,7,Minor
+17:01:50,Shaft A,Coal,Drill,Transportation,18,Day,Rain,N/A,Partial,4,Moderate
+11:20:07,Tunnel 1,Coal,None,Explosion,7,Day,N/A,Limestone,No,5,Moderate
+4:56:38,Drift 2,Coal,Haul Truck,Transportation,23,Day,Clear,Shale,Partial,3,Minor
+11:03:36,Drift 2,Coal,Drill,Transportation,21,Night,N/A,Shale,Partial,7,Minor
+8:08:35,Surface Area,Metal,Drill,Handling Materials,20,Afternoon,Snow,N/A,No,3,Moderate
+7:14:16,Drift 2,Coal,None,Fire,22,Night,Rain,N/A,Yes,2,Moderate
+7:49:20,Tunnel 1,Coal,Loader,Gas Leak,20,Night,Snow,N/A,Partial,5,Fatal
+7:47:49,Shaft A,Coal,None,Handling Materials,9,Day,Snow,Limestone,No,1,Moderate
+16:51:05,Stope 3,Coal,Drill,Handling Materials,21,Night,Fog,Sandstone,Yes,3,Minor
+11:05:23,Tunnel 1,Coal,None,Fire,16,Day,Fog,Shale,No,7,Moderate
+0:23:47,Surface Area,Non-Metal,Haul Truck,Fall of Ground,20,Day,N/A,Sandstone,Partial,10,Severe
+9:36:42,Tunnel 1,Metal,Haul Truck,Explosion,12,Night,Fog,Shale,Yes,4,Severe
+9:58:38,Drift 2,Metal,None,Transportation,23,Afternoon,Fog,Granite,No,7,Moderate
+13:20:53,Tunnel 1,Metal,Haul Truck,Gas Leak,27,Day,Clear,Shale,Partial,2,Fatal
+3:36:38,Tunnel 1,Non-Metal,Haul Truck,Explosion,27,Day,Fog,Limestone,No,4,Fatal
+14:34:42,Drift 2,Coal,None,Transportation,21,Afternoon,Snow,N/A,No,1,Moderate
+6:55:23,Shaft A,Coal,Loader,Handling Materials,30,Night,Clear,Limestone,No,4,Minor
+5:39:41,Shaft A,Metal,None,Handling Materials,23,Day,Rain,Granite,Yes,4,Minor
+15:37:59,Stope 3,Metal,Drill,Equipment Failure,16,Night,N/A,N/A,Yes,10,Minor
+11:31:05,Shaft A,Non-Metal,Loader,Explosion,1,Night,Rain,Shale,No,6,Fatal
+10:01:23,Shaft A,Non-Metal,Loader,Explosion,17,Night,N/A,Limestone,Yes,10,Severe
+4:37:10,Surface Area,Metal,Conveyor,Explosion,2,Night,Snow,Shale,Yes,6,Fatal
+0:28:13,Stope 3,Coal,Loader,Transportation,19,Afternoon,N/A,Sandstone,No,7,Moderate
+21:10:38,Shaft A,Metal,Drill,Fall of Ground,1,Day,N/A,Limestone,Partial,7,Severe
+7:52:40,Drift 2,Non-Metal,Drill,Fall of Ground,1,Night,Rain,N/A,Yes,0,Minor
+16:55:15,Shaft A,Coal,Haul Truck,Equipment Failure,10,Night,Clear,Granite,Yes,9,Moderate
+20:09:00,Surface Area,Coal,Loader,Fire,30,Day,Clear,Limestone,Partial,6,Minor
+23:18:52,Drift 2,Coal,Loader,Fall of Ground,7,Afternoon,Fog,Granite,Partial,7,Severe

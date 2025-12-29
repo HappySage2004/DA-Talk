@@ -6,7 +6,7 @@ from PySide6.QtCore import Signal, QTimer
 
 
 from result_renderer import ResultRenderer
-from ui_app.executor.executor_client import ExecutorWorker
+from executor.executor_client import ExecutorWorker
 from controller import QueryController
 
 
@@ -16,10 +16,10 @@ class NotebookBlock(QFrame):
     request_move_up = Signal(object)
     request_move_down = Signal(object)
 
-    IDLE = "idle"
+    IDLE    = "idle"
     RUNNING = "running"
     SUCCESS = "success"
-    ERROR = "error"
+    ERROR   = "error"
 
     def __init__(self, data_context):
         super().__init__()

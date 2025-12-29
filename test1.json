@@ -1,0 +1,20 @@
+[
+  {
+    "query": "Bluh 1",
+    "state": "idle",
+    "code": "",
+    "code_visible": false
+  },
+  {
+    "query": "Bleh 2",
+    "state": "idle",
+    "code": "",
+    "code_visible": false
+  },
+  {
+    "query": "Blah 3",
+    "state": "idle",
+    "code": "",
+    "code_visible": false
+  }
+]

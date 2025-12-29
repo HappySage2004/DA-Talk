@@ -1,4 +1,5 @@
 from PySide6.QtWidgets import QWidget, QVBoxLayout, QScrollArea
+import json
 from notebook_block import NotebookBlock
 
 
@@ -7,6 +8,13 @@ class NotebookArea(QScrollArea):
         super().__init__()
         self.data_context = data_context
         self.setWidgetResizable(True)
+
+        self.setStyleSheet("""
+            QScrollArea {
+                background-color: #1e1e1e;
+                border: None;
+            }
+        """)
 
         self.container = QWidget()
         self.layout = QVBoxLayout(self.container)
@@ -38,3 +46,37 @@ class NotebookArea(QScrollArea):
         if i < self.layout.count() - 2:
             self.layout.removeWidget(block)
             self.layout.insertWidget(i + 1, block)
+
+
+    def save_state(self, path):
+        blocks = []
+        for i in range(self.layout.count() - 1):  # skip stretch
+            block = self.layout.itemAt(i).widget()
+            blocks.append(block.to_dict())
+
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(blocks, f, indent=2)
+
+    def load_state(self, path):
+        import json
+
+        with open(path, "r", encoding="utf-8") as f:
+            blocks_data = json.load(f)
+
+        # Clear existing blocks
+        for i in reversed(range(self.layout.count() - 1)):
+            widget = self.layout.itemAt(i).widget()
+            widget.setParent(None)
+            widget.deleteLater()
+
+        # Rebuild blocks
+        for block_data in blocks_data:
+            block = NotebookBlock(self.data_context)
+            block.from_dict(block_data)
+
+            block.request_delete.connect(self.delete_block)
+            block.request_move_up.connect(self.move_up)
+            block.request_move_down.connect(self.move_down)
+
+            self.layout.insertWidget(self.layout.count() - 1, block)
+

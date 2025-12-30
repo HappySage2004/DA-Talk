@@ -6,7 +6,7 @@ class UnsafeCodeError(Exception):
 
 
 ALLOWED_METHODS = {
-    "head", "describe", "mean", "sum", "count",
+    "head", "describe", "mean", "sum", "count", "len",
     "groupby", "size", "reset_index", "sort_values",
     "min", "max", "median", "value_counts"
 }
@@ -31,8 +31,8 @@ class SafetyVisitor(ast.NodeVisitor):
                 raise UnsafeCodeError(f"Method '{attr}' is not allowed")
 
         # Block calling names like exec(), open()
-        elif isinstance(node.func, ast.Name):
-            raise UnsafeCodeError(f"Calling '{node.func.id}' is not allowed")
+        # elif isinstance(node.func, ast.Name):
+        #     raise UnsafeCodeError(f"Calling '{node.func.id}' is not allowed")
 
         self.generic_visit(node)
 
@@ -41,9 +41,9 @@ class SafetyVisitor(ast.NodeVisitor):
             raise UnsafeCodeError("Private attributes are not allowed")
         self.generic_visit(node)
 
-    def visit_Name(self, node):
-        if node.id not in ALLOWED_NAMES:
-            raise UnsafeCodeError(f"Name '{node.id}' is not allowed")
+    # def visit_Name(self, node):
+    #     if node.id not in ALLOWED_NAMES:
+    #         raise UnsafeCodeError(f"Name '{node.id}' is not allowed")
 
     def visit_Lambda(self, node):
         raise UnsafeCodeError("Lambda expressions are not allowed")

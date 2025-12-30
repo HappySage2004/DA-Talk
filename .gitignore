@@ -1,2 +1,4 @@
 ds_env/
+da_env/
+.env
 ui_app/__pycache__/

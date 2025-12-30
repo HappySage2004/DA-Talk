@@ -3,7 +3,7 @@ import json
 import traceback
 import pandas as pd
 
-from executor.safety import validate_code, UnsafeCodeError
+from safety import validate_code, UnsafeCodeError
 
 
 def main():
@@ -15,7 +15,6 @@ def main():
 
         df = pd.read_csv(csv_path)
 
-
         # 🔒 AST safety check
         validate_code(code)
 
@@ -23,6 +22,7 @@ def main():
         allowed_globals = {
             "df": df,
             "pd": pd,
+            "len": len,
         }
         # Execute code
         result = eval(code, {"__builtins__": {}}, allowed_globals)

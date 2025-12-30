@@ -1,9 +1,13 @@
 from PySide6.QtWidgets import QWidget, QVBoxLayout, QScrollArea
+from PySide6.QtCore import Signal
 import json
 from notebook_block import NotebookBlock
 
 
 class NotebookArea(QScrollArea):
+
+    structure_changed = Signal()
+
     def __init__(self, data_context):
         super().__init__()
         self.data_context = data_context
@@ -29,23 +33,31 @@ class NotebookArea(QScrollArea):
         block.request_move_up.connect(self.move_up)
         block.request_move_down.connect(self.move_down)
 
+        self.structure_changed.emit()
         self.layout.insertWidget(self.layout.count() - 1, block)
 
     def delete_block(self, block):
         block.setParent(None)
         block.deleteLater()
+        self.structure_changed.emit()
+
 
     def move_up(self, block):
         i = self.layout.indexOf(block)
         if i > 0:
             self.layout.removeWidget(block)
             self.layout.insertWidget(i - 1, block)
+        
+        self.structure_changed.emit()
+
 
     def move_down(self, block):
         i = self.layout.indexOf(block)
         if i < self.layout.count() - 2:
             self.layout.removeWidget(block)
             self.layout.insertWidget(i + 1, block)
+        
+        self.structure_changed.emit()
 
 
     def save_state(self, path):

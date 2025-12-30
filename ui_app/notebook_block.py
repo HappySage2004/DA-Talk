@@ -7,6 +7,7 @@ from PySide6.QtCore import Signal, QTimer
 
 from result_renderer import ResultRenderer
 from executor.executor_client import ExecutorWorker
+from services.gemini_llm_service import GeminiClient
 from controller import QueryController
 
 
@@ -21,18 +22,21 @@ class NotebookBlock(QFrame):
     SUCCESS = "success"
     ERROR   = "error"
 
+    state_changed = Signal()
+
     def __init__(self, data_context):
         super().__init__()
         self.data_context = data_context
         self.state = self.IDLE
-        self.controller = QueryController(self.data_context)
+        self.llm_client = GeminiClient()
+        self.controller = QueryController(self.data_context, self.llm_client)
         self.worker = None
 
 
         self.setStyleSheet("""
                            QFrame {
                                     background-color: #1e1e1e;
-                                    border: 1px solid #3c3c3c;
+                                    border: 1px solid #ffb700;
                                     border-radius: 8px;
                                   }
                             """)
@@ -148,15 +152,6 @@ class NotebookBlock(QFrame):
         self.worker.start()
 
 
-
-    def _fake_result(self):
-        df = self.data_context.df
-        self.code_view.setText("df.head()")
-
-        self.renderer.show_table(df)
-        self._set_state(self.SUCCESS)
-
-
     def to_dict(self):
         return {
             "query": self.query_input.toPlainText(),
@@ -186,10 +181,12 @@ class NotebookBlock(QFrame):
             df = pd.DataFrame(output["data"])
             self.renderer.show_table(df)
 
+        self.state_changed.emit()
         self._set_state(self.SUCCESS)
 
 
     def on_error(self, message):
         self.renderer.show_error(message)
+        self.state_changed.emit()
         self._set_state(self.ERROR)
 

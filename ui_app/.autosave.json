@@ -1,0 +1,20 @@
+[
+  {
+    "query": "Describe the data.",
+    "state": "success",
+    "code": "df.describe(include='all')",
+    "code_visible": false
+  },
+  {
+    "query": "how does the incident type vary?",
+    "state": "success",
+    "code": "df[\"Incident Type\"].value_counts()",
+    "code_visible": false
+  },
+  {
+    "query": "",
+    "state": "idle",
+    "code": "",
+    "code_visible": false
+  }
+]

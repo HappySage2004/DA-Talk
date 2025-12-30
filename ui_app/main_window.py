@@ -7,6 +7,7 @@ from PySide6.QtCore import Qt
 
 from notebook_area import NotebookArea
 from data_context import DataContext
+from autosave import AutosaveManager
 
 
 class MainWindow(QMainWindow):
@@ -28,38 +29,25 @@ class MainWindow(QMainWindow):
         splitter = QSplitter(Qt.Horizontal)
         main_layout.addWidget(splitter)
 
-        # splitter.addWidget(self._create_left_pane())
         splitter.addWidget(self._create_center_pane())
         splitter.addWidget(self._create_right_pane())
 
         splitter.setSizes([1000, 250])
 
-
-    # def _create_left_pane(self):
-    #     pane = QWidget()
-    #     pane.setFixedWidth(80)
-    #     pane.setStyleSheet("""
-    #                        QWidget {
-    #                                 background-color: #000000;
-    #                               }
-    #                         """)
-    #     layout = QVBoxLayout(pane)
-    #     layout.setAlignment(Qt.AlignTop)
-
-    #     sidebar = QListWidget()
-    #     sidebar.addItem("📂")
-    #     sidebar.addItem("💬")
-    #     sidebar.addItem("📊")
-    #     sidebar.addItem("⚙️")
-
-    #     sidebar.setSpacing(10)
-    #     layout.addWidget(sidebar)
-    #     return pane
+        #autosave connectors
+        self.autosave = AutosaveManager(self.notebook)
+        self.notebook.structure_changed.connect(self.autosave.request)
+        self._connect_block_signals()
 
 
     def _create_center_pane(self):
         container = QWidget()
         layout = QVBoxLayout(container)
+        container.setStyleSheet("""
+                                QWidget {
+                                            background-color: #1E2328;
+                                        }
+                                """)
 
         self.notebook = NotebookArea(self.data_context)
         layout.addWidget(self.notebook)
@@ -76,7 +64,7 @@ class MainWindow(QMainWindow):
         layout = QVBoxLayout(pane)
         pane.setStyleSheet("""
                            QWidget {
-                                    background-color: #1b222c;
+                                    background-color: #1E2328;
                                    }
                             """)
 
@@ -101,7 +89,7 @@ class MainWindow(QMainWindow):
         menubar = QMenuBar(self)
         menubar.setStyleSheet("""
                            QWidget {
-                                    background-color: #1b222c;
+                                    background-color: #1E2328;
                                    }
                             """)
         self.setMenuBar(menubar)
@@ -133,4 +121,10 @@ class MainWindow(QMainWindow):
         )
         if path:
             self.notebook.load_state(path)
+
+    def _connect_block_signals(self):
+        for i in range(self.notebook.layout.count() - 1):
+            block = self.notebook.layout.itemAt(i).widget()
+            block.state_changed.connect(self.autosave.request)
+
 

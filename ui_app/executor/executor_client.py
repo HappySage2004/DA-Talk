@@ -1,6 +1,6 @@
 import subprocess
 import json
-import sys
+import sys, os
 from PySide6.QtCore import QObject, Signal, QThread
 
 
@@ -20,8 +20,11 @@ class ExecutorWorker(QThread):
                 "code": self.code
             })
 
+            current_dir = os.path.dirname(os.path.abspath(__file__))
+            runner_path = os.path.join(current_dir, "runner.py")
+
             proc = subprocess.run(
-                [sys.executable, "executor/runner.py"],
+                [sys.executable, runner_path],
                 input=payload,
                 text=True,
                 capture_output=True,
@@ -36,4 +39,5 @@ class ExecutorWorker(QThread):
                 self.error.emit(result["error"])
 
         except Exception as e:
+            print(f"ERROR -- occured while running executor worker -- {str(e)}")
             self.error.emit(str(e))

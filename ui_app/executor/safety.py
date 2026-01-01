@@ -8,7 +8,10 @@ class UnsafeCodeError(Exception):
 ALLOWED_METHODS = {
     "head", "describe", "mean", "sum", "count", "len",
     "groupby", "size", "reset_index", "sort_values",
-    "min", "max", "median", "value_counts"
+    "min", "max", "median", "value_counts", "unique", "nunique",
+    "dropna", "fillna", "isnull", "notnull", "astype",
+    "merge", "join", "concat", "apply", "map", "filter",
+    "drop", "rename", "pivot", "pivot_table", "select_dtypes",
 }
 
 ALLOWED_NAMES = {"df", "pd"}

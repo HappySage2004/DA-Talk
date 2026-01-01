@@ -1,0 +1,8 @@
+[
+  {
+    "query": "What are the means of the numerical columns?",
+    "state": "success",
+    "code": "df.select_dtypes(include=['number']).mean()",
+    "code_visible": false
+  }
+]

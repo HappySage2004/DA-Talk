@@ -1,8 +1,9 @@
 from PySide6.QtWidgets import (
-    QVBoxLayout, QHBoxLayout,
+    QVBoxLayout, QHBoxLayout, 
     QTextEdit, QPushButton, QLabel, QFrame
 )
 from PySide6.QtCore import Signal, QTimer
+from PySide6.QtGui import QTextOption
 
 
 from result_renderer import ResultRenderer
@@ -32,7 +33,6 @@ class NotebookBlock(QFrame):
         self.controller = QueryController(self.data_context, self.llm_client)
         self.worker = None
 
-
         self.setStyleSheet("""
                            QFrame {
                                     background-color: #1e1e1e;
@@ -47,8 +47,24 @@ class NotebookBlock(QFrame):
         # ── Header ─────────────────────────
         header = QHBoxLayout()
 
+        status_container = QFrame()
+        status_container.setStyleSheet("""
+                           QFrame {
+                                    background-color: #1e1e1e;
+                                    border: 1px solid #ffb700;
+                                    border-radius: 8px;
+                                  }
+                            """)
+        
+        container_layout = QHBoxLayout(status_container)
+        container_layout.setContentsMargins(4, 2, 4, 2)
+
         self.status_dot = QLabel("●")
+        self.status_dot.setStyleSheet("border: None")
         self.status_label = QLabel("Idle")
+        self.status_label.setStyleSheet("border: None")
+        container_layout.addWidget(self.status_dot)
+        container_layout.addWidget(self.status_label)
 
         move_up = QPushButton("↑")
         move_down = QPushButton("↓")
@@ -61,8 +77,7 @@ class NotebookBlock(QFrame):
         for b in (move_up, move_down, delete):
             b.setFixedWidth(28)
 
-        header.addWidget(self.status_dot)
-        header.addWidget(self.status_label)
+        header.addWidget(status_container)
         header.addStretch()
         header.addWidget(move_up)
         header.addWidget(move_down)
@@ -74,7 +89,10 @@ class NotebookBlock(QFrame):
         # ── Input ──────────────────────────
         self.query_input = QTextEdit()
         self.query_input.setPlaceholderText("Ask a question about your data…")
-        self.query_input.setFixedHeight(80)
+        self.query_input.setMinimumHeight(40)  # Minimum height for single line
+        self.query_input.setMaximumHeight(200)  # Maximum height before scrolling
+        self.query_input.setWordWrapMode(QTextOption.WrapMode.WordWrap) # Enable word wrap
+        self.query_input.textChanged.connect(self.adjust_input_height) # Connect to adjust height dynamically
         layout.addWidget(self.query_input)
 
 
@@ -128,7 +146,8 @@ class NotebookBlock(QFrame):
 
 
     def run_query(self):
-        if not self.data_context.is_loaded():
+        dataset = self.data_context.active_dataset()
+        if not dataset:
             self.renderer.show_error("No dataset loaded.")
             return
 
@@ -143,7 +162,7 @@ class NotebookBlock(QFrame):
         self.code_view.setText(code)
 
         self.worker = ExecutorWorker(
-            csv_path=self.data_context.path,
+            csv_path=dataset.path,
             code=code
         )
 
@@ -189,4 +208,19 @@ class NotebookBlock(QFrame):
         self.renderer.show_error(message)
         self.state_changed.emit()
         self._set_state(self.ERROR)
+
+
+    # ── Helpers ─────────────────────────────
+    def adjust_input_height(self):
+        """Adjust the height of the input field based on content."""
+        doc_height = self.query_input.document().size().height()
+        margins = self.query_input.contentsMargins()
+        
+        # Calculate the ideal height
+        ideal_height = int(doc_height + margins.top() + margins.bottom() + 10)
+        
+        # Constrain between min and max
+        new_height = max(40, min(ideal_height, 200))
+        
+        self.query_input.setFixedHeight(new_height)
 

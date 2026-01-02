@@ -8,8 +8,13 @@ class QueryController:
         self.llm = llm_client
         self.max_retries = max_retries
 
+
     def generate_code(self, user_query: str) -> str:
-        df = self.data_context.df
+        dataset = self.data_context.active_dataset()
+        if dataset is None:
+            raise RuntimeError("No active dataset selected.")
+
+        df = dataset.df
         error_feedback = ""
 
         for attempt in range(self.max_retries):

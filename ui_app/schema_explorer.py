@@ -26,7 +26,11 @@ class SchemaExplorer(QWidget):
         self.data_context.data_loaded.connect(self.refresh)
 
     def refresh(self):
-        df = self.data_context.df
+        dataset = self.data_context.active_dataset()
+        if not dataset:
+            return
+
+        df = dataset.df
         self.tree.clear()
 
         self.summary.setText(

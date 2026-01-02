@@ -1,7 +1,7 @@
 from PySide6.QtWidgets import (
     QMainWindow, QWidget, QHBoxLayout, QVBoxLayout, QMenuBar,
     QListWidget, QPushButton, QSplitter, QLabel, QFileDialog,
-    QStackedWidget
+    QStackedWidget, QComboBox
 )
 from PySide6.QtGui import QAction
 from PySide6.QtCore import Qt
@@ -45,6 +45,14 @@ class MainWindow(QMainWindow):
         # # Create custom title bar
         # title_bar = self.create_custom_title_bar()
         # container_layout.addWidget(title_bar)
+
+
+        # data context sync
+        self.data_context.data_loaded.connect(self.refresh_dataset_selector)
+        self.data_context.active_dataset_changed.connect(self.schema_explorer.refresh)
+        self.data_context.active_dataset_changed.connect(
+            lambda: self.dataset_label.setText(self.data_context.summary()))
+
 
         # autosave connectors
         self.autosave = AutosaveManager(self.notebook)
@@ -91,6 +99,14 @@ class MainWindow(QMainWindow):
         layout.addWidget(load_btn)
         layout.addWidget(self.dataset_label)
 
+        # Create dataset selector
+        self.dataset_selector = QComboBox()
+        self.dataset_selector.currentTextChanged.connect(
+            self.data_context.set_active
+        )
+
+        layout.addWidget(self.dataset_selector)
+
         return pane
 
 
@@ -108,11 +124,20 @@ class MainWindow(QMainWindow):
 
     def load_csv(self):
         path, _ = QFileDialog.getOpenFileName(
-            self, "Open CSV", "", "CSV Files (*.csv)"
+            self, "Add CSV Dataset", "", "CSV Files (*.csv)"
         )
         if path:
-            self.data_context.load_csv(path)
+            self.data_context.add_csv(path)
             self.dataset_label.setText(self.data_context.summary())
+
+    def refresh_dataset_selector(self):
+        self.dataset_selector.blockSignals(True)
+        self.dataset_selector.clear()
+        self.dataset_selector.addItems(self.data_context.dataset_names())
+        self.dataset_selector.setCurrentText(self.data_context.active_name)
+        self.dataset_selector.blockSignals(False)
+
+
 
 
     def _create_menu(self):
